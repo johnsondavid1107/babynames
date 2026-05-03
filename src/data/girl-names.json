@@ -1,354 +1,2402 @@
 [
-  { "id": "amelia", "name": "Amelia", "origin": "Germanic", "meaning": "Industrious and striving — a name carried by hard-working women across centuries." },
-  { "id": "olivia", "name": "Olivia", "origin": "Latin", "meaning": "From the olive tree, an enduring symbol of peace, wisdom, and quiet strength." },
-  { "id": "emma", "name": "Emma", "origin": "Germanic", "meaning": "Whole and universal — rooted in the word for the entire world embraced." },
-  { "id": "ava", "name": "Ava", "origin": "Latin", "meaning": "Like a bird; a name evoking life, breath, and graceful flight." },
-  { "id": "sophia", "name": "Sophia", "origin": "Greek", "meaning": "Wisdom itself — once revered as a divine quality and the patron of all knowledge." },
-  { "id": "isabella", "name": "Isabella", "origin": "Hebrew", "meaning": "My God is abundance — a regal name worn by queens of Spain and Portugal." },
-  { "id": "mia", "name": "Mia", "origin": "Italian", "meaning": "Mine — a tender, possessive form of love, also linked to Maria." },
-  { "id": "charlotte", "name": "Charlotte", "origin": "French", "meaning": "Free woman — feminine of Charles, blending elegance with quiet independence." },
-  { "id": "luna", "name": "Luna", "origin": "Latin", "meaning": "The moon — Roman goddess of night, dreams, and feminine intuition." },
-  { "id": "harper", "name": "Harper", "origin": "English", "meaning": "One who plays the harp — a name once given to wandering musicians and poets." },
-  { "id": "evelyn", "name": "Evelyn", "origin": "English", "meaning": "Wished-for child; longed for and dearly anticipated by those who waited." },
-  { "id": "abigail", "name": "Abigail", "origin": "Hebrew", "meaning": "My father's joy — a biblical name belonging to a wise and graceful queen." },
-  { "id": "ella", "name": "Ella", "origin": "Germanic", "meaning": "All, light, or fairy maiden — a luminous name of multiple gentle origins." },
-  { "id": "scarlett", "name": "Scarlett", "origin": "English", "meaning": "Bright, vivid red — once an occupational name for those who dyed fine cloth." },
-  { "id": "grace", "name": "Grace", "origin": "Latin", "meaning": "Divine favor and elegance of movement — a virtue made into a name." },
-  { "id": "chloe", "name": "Chloe", "origin": "Greek", "meaning": "A young green shoot of springtime — an epithet of the harvest goddess Demeter." },
-  { "id": "camila", "name": "Camila", "origin": "Latin", "meaning": "A young attendant at sacred ceremonies — devout, graceful, and noble." },
-  { "id": "penelope", "name": "Penelope", "origin": "Greek", "meaning": "The patient weaver — Odysseus's faithful wife, wise and quietly enduring." },
-  { "id": "riley", "name": "Riley", "origin": "Irish", "meaning": "Courageous and valiant — derived from a clan name meaning bravery." },
-  { "id": "layla", "name": "Layla", "origin": "Arabic", "meaning": "Born of the night — a famed beauty in classical Arabic poetry and legend." },
-  { "id": "lily", "name": "Lily", "origin": "Latin", "meaning": "The lily flower — a long-standing emblem of purity, renewal, and motherhood." },
-  { "id": "nora", "name": "Nora", "origin": "Latin", "meaning": "Honor and light — a softer cousin of Eleanor, simple and luminous." },
-  { "id": "zoey", "name": "Zoey", "origin": "Greek", "meaning": "Life itself — chosen by early Christians to mean life everlasting." },
-  { "id": "mila", "name": "Mila", "origin": "Slavic", "meaning": "Gracious and dear — a tender shortening of names meaning beloved." },
-  { "id": "aurora", "name": "Aurora", "origin": "Latin", "meaning": "Goddess of dawn — she who lifts the first golden light into the sky." },
-  { "id": "violet", "name": "Violet", "origin": "Latin", "meaning": "The violet flower — a Victorian symbol of modesty and faithful love." },
-  { "id": "hazel", "name": "Hazel", "origin": "English", "meaning": "The hazel tree — Celtic lore considered it a guardian of wisdom and protection." },
-  { "id": "ellie", "name": "Ellie", "origin": "Greek", "meaning": "Bright shining one — a luminous diminutive of Eleanor and Helen." },
-  { "id": "nova", "name": "Nova", "origin": "Latin", "meaning": "New — and in astronomy, a star that suddenly blazes into brilliance." },
-  { "id": "stella", "name": "Stella", "origin": "Latin", "meaning": "Star — a name romanticized by poets and given to those born to shine." },
-  { "id": "hannah", "name": "Hannah", "origin": "Hebrew", "meaning": "Grace and favor — the biblical mother who prayed her child into being." },
-  { "id": "leah", "name": "Leah", "origin": "Hebrew", "meaning": "Weary or gentle — the tender, deeply loved matriarch of the Old Testament." },
-  { "id": "lucy", "name": "Lucy", "origin": "Latin", "meaning": "Light, often given to children born at daybreak — feminine of Lucius." },
-  { "id": "willow", "name": "Willow", "origin": "English", "meaning": "Slender and graceful as the willow tree — flexible, resilient, and serene." },
-  { "id": "ivy", "name": "Ivy", "origin": "English", "meaning": "Faithful evergreen vine — symbol of fidelity and lasting friendship." },
-  { "id": "everly", "name": "Everly", "origin": "English", "meaning": "From the wild boar meadow — a place name evoking openness and brave spirit." },
-  { "id": "naomi", "name": "Naomi", "origin": "Hebrew", "meaning": "Pleasantness and delight — the wise mother-in-law who guided Ruth." },
-  { "id": "maya", "name": "Maya", "origin": "Sanskrit", "meaning": "Illusion or dream — the divine creative play that shapes the visible world." },
-  { "id": "delilah", "name": "Delilah", "origin": "Hebrew", "meaning": "Delicate — a biblical beauty whose name has long evoked allure and softness." },
-  { "id": "claire", "name": "Claire", "origin": "French", "meaning": "Clear and bright — the kind of light that needs no embellishment." },
-  { "id": "aaliyah", "name": "Aaliyah", "origin": "Arabic", "meaning": "Exalted, lofty — one who rises above and is held in high regard." },
-  { "id": "elena", "name": "Elena", "origin": "Greek", "meaning": "Shining light — a soft, melodic form of Helen used across Europe." },
-  { "id": "aria", "name": "Aria", "origin": "Italian", "meaning": "A solo melody in opera — air given form, meant to move the listener." },
-  { "id": "athena", "name": "Athena", "origin": "Greek", "meaning": "Greek goddess of wisdom, craft, and just warfare — protector of cities." },
-  { "id": "iris", "name": "Iris", "origin": "Greek", "meaning": "Rainbow goddess and divine messenger — a bridge between earth and heaven." },
-  { "id": "ruby", "name": "Ruby", "origin": "Latin", "meaning": "Deep red gemstone — believed in folklore to protect the heart and inspire passion." },
-  { "id": "rose", "name": "Rose", "origin": "Latin", "meaning": "The rose flower — the oldest symbol of love and beauty in the Western world." },
-  { "id": "alice", "name": "Alice", "origin": "Germanic", "meaning": "Of noble kin — a name worn by saints, queens, and one curious girl in Wonderland." },
-  { "id": "sienna", "name": "Sienna", "origin": "Italian", "meaning": "A warm reddish-orange earth tone, named after the rolling Tuscan city." },
-  { "id": "juniper", "name": "Juniper", "origin": "Latin", "meaning": "The evergreen juniper shrub — youthful, fragrant, and quietly enduring." },
-  { "id": "freya", "name": "Freya", "origin": "Norse", "meaning": "Norse goddess of love, beauty, and fertility — she who rides with cats." },
-  { "id": "wren", "name": "Wren", "origin": "English", "meaning": "A small, lively songbird — long considered the king of birds in folklore." },
-  { "id": "clara", "name": "Clara", "origin": "Latin", "meaning": "Bright and clear — beloved in romantic music, especially by Schumann." },
-  { "id": "audrey", "name": "Audrey", "origin": "English", "meaning": "Noble strength — quiet, dignified power, made famous by Audrey Hepburn." },
-  { "id": "june", "name": "June", "origin": "Latin", "meaning": "Young; born in summer — named after the Roman goddess Juno's month." },
-  { "id": "esme", "name": "Esme", "origin": "French", "meaning": "Beloved and esteemed — used by Salinger for one of his most graceful characters." },
-  { "id": "sage", "name": "Sage", "origin": "Latin", "meaning": "Wise, and the healing herb of long life — a name with both calm and clarity." },
-  { "id": "celeste", "name": "Celeste", "origin": "Latin", "meaning": "Heavenly — belonging to the sky and the soft music of the spheres." },
-  { "id": "daisy", "name": "Daisy", "origin": "English", "meaning": "Day's eye — the cheerful flower that opens with the first light of morning." },
-  { "id": "eliza", "name": "Eliza", "origin": "Hebrew", "meaning": "Pledged to God — a graceful, literary form of Elizabeth." },
-  { "id": "rosalie", "name": "Rosalie", "origin": "Latin", "meaning": "Of the rose garden — soft, romantic, and rooted in old French poetry." },
-  { "id": "matilda", "name": "Matilda", "origin": "Germanic", "meaning": "Mighty in battle — a name worn by medieval queens and a famously bookish girl." },
-  { "id": "millie", "name": "Millie", "origin": "Germanic", "meaning": "Gentle strength — a tender form of Mildred or Millicent." },
-  { "id": "thea", "name": "Thea", "origin": "Greek", "meaning": "Goddess and divine gift — the Titaness of light and shining things." },
-  { "id": "anya", "name": "Anya", "origin": "Slavic", "meaning": "Grace and favor — a Slavic and Russian form of Anna." },
-  { "id": "lila", "name": "Lila", "origin": "Sanskrit", "meaning": "The divine play of creation — also night and the lilac flower." },
-  { "id": "bella", "name": "Bella", "origin": "Italian", "meaning": "Beautiful — a single bright word that needs no further explanation." },
-  { "id": "zara", "name": "Zara", "origin": "Arabic", "meaning": "Radiance and a blooming flower — a name that suggests dawn unfolding." },
-  { "id": "amara", "name": "Amara", "origin": "Igbo", "meaning": "Grace — also bitter in Latin and eternal in Sanskrit, layered with meaning." },
-  { "id": "anika", "name": "Anika", "origin": "Sanskrit", "meaning": "Graceful and brilliant — also a Slavic diminutive of Anna." },
-  { "id": "saoirse", "name": "Saoirse", "origin": "Irish", "meaning": "Freedom — a modern Irish name born during the country's struggle for independence." },
-  { "id": "niamh", "name": "Niamh", "origin": "Irish", "meaning": "Bright and radiant — a legendary princess of Tír na nÓg, the land of youth." },
-  { "id": "siobhan", "name": "Siobhan", "origin": "Irish", "meaning": "God is gracious — the lyrical Irish form of Joan." },
-  { "id": "maeve", "name": "Maeve", "origin": "Irish", "meaning": "She who intoxicates — a fierce Celtic warrior queen of myth." },
-  { "id": "fiona", "name": "Fiona", "origin": "Gaelic", "meaning": "Fair and white — a literary name coined in the romantic Highland tradition." },
-  { "id": "rowan", "name": "Rowan", "origin": "Gaelic", "meaning": "Little redhead, or the rowan tree — believed to ward off harm in Celtic lore." },
-  { "id": "imogen", "name": "Imogen", "origin": "Celtic", "meaning": "Beloved daughter — first appearing in a Shakespeare play through a printer's twist." },
-  { "id": "tess", "name": "Tess", "origin": "Greek", "meaning": "The harvester who reaps what she has sown — strong and grounded in nature." },
-  { "id": "elise", "name": "Elise", "origin": "Hebrew", "meaning": "God is my oath — immortalized in Beethoven's tender Für Elise." },
-  { "id": "margot", "name": "Margot", "origin": "French", "meaning": "Pearl — a French form prized for its quiet, vintage elegance." },
-  { "id": "colette", "name": "Colette", "origin": "French", "meaning": "Victory of the people — also the pen name of one of France's great women writers." },
-  { "id": "simone", "name": "Simone", "origin": "Hebrew", "meaning": "She has heard — a name carried by philosophers and saints alike." },
-  { "id": "elodie", "name": "Elodie", "origin": "French", "meaning": "Foreign riches — a name that hints at distant treasures and rare beauty." },
-  { "id": "amelie", "name": "Amelie", "origin": "French", "meaning": "Hardworking and striving — softened in French to feel both whimsical and warm." },
-  { "id": "louise", "name": "Louise", "origin": "French", "meaning": "Renowned warrior — feminine of Louis, worn by queens and quiet revolutionaries." },
-  { "id": "noemie", "name": "Noemie", "origin": "Hebrew", "meaning": "Pleasantness — the French form of Naomi, lyrical and bright." },
-  { "id": "vivienne", "name": "Vivienne", "origin": "French", "meaning": "Alive and full of life — a name with French elegance and a literary edge." },
-  { "id": "celine", "name": "Celine", "origin": "Latin", "meaning": "Heavenly — a French form of Celia tied to the night sky." },
-  { "id": "florence", "name": "Florence", "origin": "Latin", "meaning": "Flourishing and in bloom — also the Italian city of Renaissance light." },
-  { "id": "beatrice", "name": "Beatrice", "origin": "Latin", "meaning": "She who brings happiness — Dante's guide through paradise in The Divine Comedy." },
-  { "id": "lucia", "name": "Lucia", "origin": "Latin", "meaning": "Light — celebrated in Italy and Sweden in winter festivals of candles." },
-  { "id": "valentina", "name": "Valentina", "origin": "Latin", "meaning": "Strong, vigorous, and in good health — feminine of Valentine." },
-  { "id": "isla", "name": "Isla", "origin": "Scottish", "meaning": "From the Scottish river Islay — quiet, flowing, and softly poetic." },
-  { "id": "olive", "name": "Olive", "origin": "Latin", "meaning": "The olive tree — symbol of peace, healing, and lasting friendship." },
-  { "id": "elsie", "name": "Elsie", "origin": "Scottish", "meaning": "Pledged to God — a Scottish pet form of Elizabeth, warm and old-fashioned." },
-  { "id": "phoebe", "name": "Phoebe", "origin": "Greek", "meaning": "Bright and radiant — a Titaness of the moon and prophecy." },
-  { "id": "rhea", "name": "Rhea", "origin": "Greek", "meaning": "Flowing — Titaness mother of the gods and the source of all rivers." },
-  { "id": "selene", "name": "Selene", "origin": "Greek", "meaning": "Greek goddess of the moon — drawn nightly across the sky in her silver chariot." },
-  { "id": "calliope", "name": "Calliope", "origin": "Greek", "meaning": "Beautiful voice — the muse of epic poetry, mother of Orpheus." },
-  { "id": "cassia", "name": "Cassia", "origin": "Greek", "meaning": "Sweet cinnamon — a fragrant spice and an ancient Mediterranean herb of warmth." },
-  { "id": "demetra", "name": "Demetra", "origin": "Greek", "meaning": "Earth mother — goddess of the harvest who renews the world each spring." },
-  { "id": "artemis", "name": "Artemis", "origin": "Greek", "meaning": "Goddess of the moon, the hunt, and wild places — fierce, free, and pure." },
-  { "id": "ariadne", "name": "Ariadne", "origin": "Greek", "meaning": "Most holy — the princess whose thread guided Theseus from the labyrinth." },
-  { "id": "evangeline", "name": "Evangeline", "origin": "Greek", "meaning": "Bearer of good news — a romantic name made famous by Longfellow's poem." },
-  { "id": "anastasia", "name": "Anastasia", "origin": "Greek", "meaning": "Resurrection and rebirth — a name of new beginnings and fresh hope." },
-  { "id": "xanthe", "name": "Xanthe", "origin": "Greek", "meaning": "Golden, yellow-haired — used by ancient Greeks for those touched by the sun." },
-  { "id": "zoe", "name": "Zoe", "origin": "Greek", "meaning": "Life — a name given since antiquity to celebrate the gift of being." },
-  { "id": "talia", "name": "Talia", "origin": "Hebrew", "meaning": "Dew from heaven — soft, fresh, and tied to the gentle quiet of dawn." },
-  { "id": "noa", "name": "Noa", "origin": "Hebrew", "meaning": "Movement and motion — one of the bold daughters who claimed their inheritance." },
-  { "id": "yael", "name": "Yael", "origin": "Hebrew", "meaning": "A mountain goat that climbs higher — symbol of strength and ascent." },
-  { "id": "shira", "name": "Shira", "origin": "Hebrew", "meaning": "Song and poetry — a name woven into prayer and celebration." },
-  { "id": "tamar", "name": "Tamar", "origin": "Hebrew", "meaning": "The date palm tree — tall, fruitful, and rooted deep in the earth." },
-  { "id": "rivka", "name": "Rivka", "origin": "Hebrew", "meaning": "To bind, to join — the Hebrew form of Rebecca, matriarch of the covenant." },
-  { "id": "miriam", "name": "Miriam", "origin": "Hebrew", "meaning": "Sea of bitterness made sweet — beloved sister of Moses and a song-leader." },
-  { "id": "ada", "name": "Ada", "origin": "Germanic", "meaning": "Noble and happy — also the name of the world's first computer programmer." },
-  { "id": "esther", "name": "Esther", "origin": "Persian", "meaning": "Star — the brave biblical queen who saved her people from destruction." },
-  { "id": "rania", "name": "Rania", "origin": "Arabic", "meaning": "Queen, gazing — a regal name shared by the modern Queen of Jordan." },
-  { "id": "yasmin", "name": "Yasmin", "origin": "Persian", "meaning": "The jasmine flower — beloved across Persia for its sweet, drifting scent." },
-  { "id": "leila", "name": "Leila", "origin": "Arabic", "meaning": "Born at night — the dark-haired heroine of Persian and Arabic love poetry." },
-  { "id": "noor", "name": "Noor", "origin": "Arabic", "meaning": "Light — pure and luminous, a name woven through Quranic verse." },
-  { "id": "amira", "name": "Amira", "origin": "Arabic", "meaning": "Princess and one who commands — a name carrying quiet authority." },
-  { "id": "soraya", "name": "Soraya", "origin": "Persian", "meaning": "The Pleiades star cluster — a constellation of seven shining sisters." },
-  { "id": "zaina", "name": "Zaina", "origin": "Arabic", "meaning": "Beauty and grace — one who adorns and is adorned." },
-  { "id": "anaya", "name": "Anaya", "origin": "Sanskrit", "meaning": "Caring and protected — the name suggests being utterly looked after." },
-  { "id": "kiara", "name": "Kiara", "origin": "Italian", "meaning": "Bright and clear — a modern blend of Chiara with international warmth." },
-  { "id": "diya", "name": "Diya", "origin": "Sanskrit", "meaning": "A small clay lamp — light kindled in the darkness, given as offering." },
-  { "id": "asha", "name": "Asha", "origin": "Sanskrit", "meaning": "Hope and wish — also Persian for truth and right order in the world." },
-  { "id": "indira", "name": "Indira", "origin": "Sanskrit", "meaning": "Beauty — an epithet of Lakshmi, goddess of fortune and abundance." },
-  { "id": "priya", "name": "Priya", "origin": "Sanskrit", "meaning": "Beloved — a name spoken often in Sanskrit poetry as the dearest of all." },
-  { "id": "sita", "name": "Sita", "origin": "Sanskrit", "meaning": "Furrow in the earth — goddess of harvest and devoted wife of Rama." },
-  { "id": "kavya", "name": "Kavya", "origin": "Sanskrit", "meaning": "Poetry — the elevated literary art of classical Indian tradition." },
-  { "id": "meera", "name": "Meera", "origin": "Sanskrit", "meaning": "Prosperous — the 16th-century mystic poet who sang her devotion to Krishna." },
-  { "id": "uma", "name": "Uma", "origin": "Sanskrit", "meaning": "Tranquility — a name of the goddess Parvati, consort of Shiva." },
-  { "id": "veda", "name": "Veda", "origin": "Sanskrit", "meaning": "Sacred knowledge — the ancient hymns at the root of Hindu wisdom." },
-  { "id": "aiko", "name": "Aiko", "origin": "Japanese", "meaning": "Beloved child — a name written with the characters for love and child." },
-  { "id": "hana", "name": "Hana", "origin": "Japanese", "meaning": "Flower — also meaning grace in Hebrew and happiness in Korean." },
-  { "id": "yuki", "name": "Yuki", "origin": "Japanese", "meaning": "Snow, or happiness — quiet, pure, and deeply connected to the seasons." },
-  { "id": "sakura", "name": "Sakura", "origin": "Japanese", "meaning": "Cherry blossom — Japan's symbol of fleeting, exquisite beauty." },
-  { "id": "akari", "name": "Akari", "origin": "Japanese", "meaning": "Soft light or brightness — the warmth of a lantern at evening." },
-  { "id": "mei", "name": "Mei", "origin": "Chinese", "meaning": "Beautiful, or plum blossom — a flower that blooms in late winter cold." },
-  { "id": "lin", "name": "Lin", "origin": "Chinese", "meaning": "Forest, or fine jade — a name suggesting depth and quiet refinement." },
-  { "id": "xiulan", "name": "Xiulan", "origin": "Chinese", "meaning": "Elegant orchid — a flower long associated with refined character." },
-  { "id": "soo", "name": "Soo", "origin": "Korean", "meaning": "Excellent and long-lived — a name wishing both quality and length of days." },
-  { "id": "haneul", "name": "Haneul", "origin": "Korean", "meaning": "Sky — wide, open, and full of possibility." },
-  { "id": "thandi", "name": "Thandi", "origin": "Zulu", "meaning": "Beloved — a tender South African name spoken in close affection." },
-  { "id": "zola", "name": "Zola", "origin": "Italian", "meaning": "Earth — a small piece of ground, also a celebrated literary surname." },
-  { "id": "ayanna", "name": "Ayanna", "origin": "Swahili", "meaning": "Beautiful flower — bright and blooming with East African warmth." },
-  { "id": "imani", "name": "Imani", "origin": "Swahili", "meaning": "Faith — one of the seven principles celebrated in Kwanzaa." },
-  { "id": "amani", "name": "Amani", "origin": "Swahili", "meaning": "Peace — a hopeful name spoken across East Africa and the Arabic world." },
-  { "id": "zuri", "name": "Zuri", "origin": "Swahili", "meaning": "Beautiful — a clear, joyful celebration of who someone already is." },
-  { "id": "nia", "name": "Nia", "origin": "Swahili", "meaning": "Purpose and intention — a Kwanzaa principle of living with direction." },
-  { "id": "kenya", "name": "Kenya", "origin": "African", "meaning": "Mountain of whiteness — named for the snow-capped peak at the equator." },
-  { "id": "jada", "name": "Jada", "origin": "Hebrew", "meaning": "He knows, also a precious green stone — wisdom carried in beauty." },
-  { "id": "zaria", "name": "Zaria", "origin": "Slavic", "meaning": "Sunrise and princess — Slavic goddess of dawn and morning star." },
-  { "id": "kinsley", "name": "Kinsley", "origin": "English", "meaning": "From the king's meadow — open fields and quiet noble roots." },
-  { "id": "raelynn", "name": "Raelynn", "origin": "American", "meaning": "Wise protector by the lake — a modern blending of Rae and Lynn." },
-  { "id": "brooklyn", "name": "Brooklyn", "origin": "Dutch", "meaning": "Pretty brook — also the name of the New York borough rich in story." },
-  { "id": "skylar", "name": "Skylar", "origin": "Dutch", "meaning": "Scholar and sky — a name evoking both bright minds and open horizons." },
-  { "id": "presley", "name": "Presley", "origin": "English", "meaning": "From the priest's meadow — a quiet, sacred clearing in the countryside." },
-  { "id": "everleigh", "name": "Everleigh", "origin": "English", "meaning": "Boar meadow — wild, brave, and rooted in the rolling English countryside." },
-  { "id": "remi", "name": "Remi", "origin": "French", "meaning": "Oarsman, or remedy — a name suggesting both motion and healing." },
-  { "id": "sloane", "name": "Sloane", "origin": "Irish", "meaning": "Warrior and raider — sleek strength wrapped in a single syllable." },
-  { "id": "blake", "name": "Blake", "origin": "English", "meaning": "Both dark and fair — a name carrying its own quiet contradiction." },
-  { "id": "quinn", "name": "Quinn", "origin": "Irish", "meaning": "Wise and intelligent — descended from a Gaelic word for counsel." },
-  { "id": "marigold", "name": "Marigold", "origin": "English", "meaning": "Mary's gold — a sun-bright flower long offered to the Virgin Mary." },
-  { "id": "magnolia", "name": "Magnolia", "origin": "Latin", "meaning": "The magnolia flower — ancient, fragrant, and symbol of resilient beauty." },
-  { "id": "poppy", "name": "Poppy", "origin": "Latin", "meaning": "The bright red wildflower — emblem of remembrance and quiet sleep." },
-  { "id": "primrose", "name": "Primrose", "origin": "English", "meaning": "First rose of spring — among the earliest flowers to greet the year." },
-  { "id": "fern", "name": "Fern", "origin": "English", "meaning": "Green plant of forests — secret and ancient, unfurling in the shade." },
-  { "id": "linnea", "name": "Linnea", "origin": "Swedish", "meaning": "Twin flower — the favorite small bloom of Carl Linnaeus, the great botanist." },
-  { "id": "astrid", "name": "Astrid", "origin": "Norse", "meaning": "Divinely beautiful — a name carried by Scandinavian queens." },
-  { "id": "saga", "name": "Saga", "origin": "Norse", "meaning": "Story — also a Norse seer goddess who sees and tells what is to come." },
-  { "id": "sigrid", "name": "Sigrid", "origin": "Norse", "meaning": "Beautiful victory — Old Norse strength married to grace." },
-  { "id": "ingrid", "name": "Ingrid", "origin": "Norse", "meaning": "Beautiful and beloved — devoted to the Norse god Ing of fertility and peace." },
-  { "id": "elin", "name": "Elin", "origin": "Welsh", "meaning": "Bright and shining — the Welsh and Scandinavian form of Helen." },
-  { "id": "cerys", "name": "Cerys", "origin": "Welsh", "meaning": "Love — a softly spoken Welsh declaration in a single name." },
-  { "id": "ffion", "name": "Ffion", "origin": "Welsh", "meaning": "The foxglove flower — tall, purple, and quietly poisonous in old herbal lore." },
-  { "id": "rhiannon", "name": "Rhiannon", "origin": "Welsh", "meaning": "Great queen — the Welsh goddess who rides a horse no one can catch." },
-  { "id": "bronwen", "name": "Bronwen", "origin": "Welsh", "meaning": "Fair and pure — a soft, ancient Welsh name for a gentle nature." },
-  { "id": "gwen", "name": "Gwen", "origin": "Welsh", "meaning": "White, blessed, and holy — the root of many Welsh names of light." },
-  { "id": "carys", "name": "Carys", "origin": "Welsh", "meaning": "Love — a modern Welsh name from the older word for cherished one." },
-  { "id": "morgan", "name": "Morgan", "origin": "Welsh", "meaning": "Sea-born — also the powerful enchantress of Arthurian legend." },
-  { "id": "tegan", "name": "Tegan", "origin": "Welsh", "meaning": "Lovely and fair — a small, fond Welsh word made into a name." },
-  { "id": "anwen", "name": "Anwen", "origin": "Welsh", "meaning": "Very beautiful — a name that simply states the obvious affection." },
-  { "id": "etta", "name": "Etta", "origin": "Germanic", "meaning": "Ruler of the home — a vintage diminutive of Henrietta and Loretta." },
-  { "id": "frida", "name": "Frida", "origin": "Germanic", "meaning": "Peace and the beloved — borne by the painter who turned pain into color." },
-  { "id": "greta", "name": "Greta", "origin": "Germanic", "meaning": "Pearl — a German diminutive of Margaret, plain-spoken and luminous." },
-  { "id": "heidi", "name": "Heidi", "origin": "Germanic", "meaning": "Of noble kin — forever tied to the Alpine girl of Johanna Spyri's story." },
-  { "id": "klara", "name": "Klara", "origin": "Germanic", "meaning": "Bright and clear — a Central European form of Clara." },
-  { "id": "lena", "name": "Lena", "origin": "Greek", "meaning": "Bright shining light — a soft form of Helen and Magdalena." },
-  { "id": "marlena", "name": "Marlena", "origin": "Germanic", "meaning": "From the high tower — a Slavic form of Magdalena with quiet dignity." },
-  { "id": "petra", "name": "Petra", "origin": "Greek", "meaning": "Stone, rock — feminine of Peter, also a rose-colored ancient city in Jordan." },
-  { "id": "renata", "name": "Renata", "origin": "Latin", "meaning": "Reborn — a name of fresh starts and renewed hope." },
-  { "id": "serena", "name": "Serena", "origin": "Latin", "meaning": "Calm and serene — a name as quiet as still water at dusk." },
-  { "id": "tamsin", "name": "Tamsin", "origin": "Cornish", "meaning": "Twin — a Cornish form of Thomasina, soft and old-fashioned." },
-  { "id": "vesna", "name": "Vesna", "origin": "Slavic", "meaning": "Slavic goddess of spring — herald of new growth and warmer days." },
-  { "id": "irina", "name": "Irina", "origin": "Greek", "meaning": "Peace — a Russian and Greek name carrying centuries of devotion." },
-  { "id": "natalia", "name": "Natalia", "origin": "Latin", "meaning": "Born on Christmas day — from the Latin word for the Lord's birthday." },
-  { "id": "katya", "name": "Katya", "origin": "Greek", "meaning": "Pure — a tender Russian diminutive of Katherine." },
-  { "id": "nadia", "name": "Nadia", "origin": "Slavic", "meaning": "Hope — a name spoken across many Slavic and Arabic-speaking lands." },
-  { "id": "sasha", "name": "Sasha", "origin": "Greek", "meaning": "Defender of mankind — a Russian short form of Alexander or Alexandra." },
-  { "id": "vera", "name": "Vera", "origin": "Slavic", "meaning": "Faith and truth — a name that promises steadiness and belief." },
-  { "id": "yana", "name": "Yana", "origin": "Slavic", "meaning": "God is gracious — a Slavic feminine of John." },
-  { "id": "magda", "name": "Magda", "origin": "Hebrew", "meaning": "From Magdala, the tower — short for Magdalena, full of quiet weight." },
-  { "id": "agnes", "name": "Agnes", "origin": "Greek", "meaning": "Pure and holy — an early Christian saint and patron of young girls." },
-  { "id": "blythe", "name": "Blythe", "origin": "English", "meaning": "Joyful and carefree — a Middle English word for cheerful spirit." },
-  { "id": "bryony", "name": "Bryony", "origin": "Greek", "meaning": "A climbing vine — a botanical name with old-world charm." },
-  { "id": "cordelia", "name": "Cordelia", "origin": "Latin", "meaning": "Heart and daughter of the sea — Lear's loyal, truthful youngest daughter." },
-  { "id": "delphine", "name": "Delphine", "origin": "Greek", "meaning": "From Delphi, place of the oracle — also linked to the dolphin." },
-  { "id": "edith", "name": "Edith", "origin": "English", "meaning": "Prosperous in war — once worn by Anglo-Saxon queens and abbesses." },
-  { "id": "eleanora", "name": "Eleanora", "origin": "Greek", "meaning": "Bright shining one — an elaborate, lyrical form of Eleanor." },
-  { "id": "estella", "name": "Estella", "origin": "Latin", "meaning": "Star — Dickens's distant, glittering heroine of Great Expectations." },
-  { "id": "francesca", "name": "Francesca", "origin": "Italian", "meaning": "Free one, from France — feminine of Francis with Italian warmth." },
-  { "id": "genevieve", "name": "Genevieve", "origin": "French", "meaning": "Tribe woman — patron saint of Paris, who kept her city safe by faith." },
-  { "id": "georgia", "name": "Georgia", "origin": "Greek", "meaning": "Worker of the earth — a feminine form of George, grounded and honest." },
-  { "id": "harriet", "name": "Harriet", "origin": "Germanic", "meaning": "Ruler of the home — a sturdy, capable name with Victorian charm." },
-  { "id": "henrietta", "name": "Henrietta", "origin": "Germanic", "meaning": "Estate ruler — feminine of Henry, with old-fashioned poise." },
-  { "id": "ines", "name": "Ines", "origin": "Spanish", "meaning": "Pure and chaste — a Spanish and Portuguese form of Agnes." },
-  { "id": "isadora", "name": "Isadora", "origin": "Greek", "meaning": "Gift of the goddess Isis — borne by the dancer who reinvented movement." },
-  { "id": "josephine", "name": "Josephine", "origin": "Hebrew", "meaning": "God will increase — feminine of Joseph and worn by an empress of France." },
-  { "id": "katarina", "name": "Katarina", "origin": "Greek", "meaning": "Pure — a Slavic and Scandinavian form of Katherine." },
-  { "id": "leonora", "name": "Leonora", "origin": "Greek", "meaning": "Light and compassion — a romantic operatic form of Eleanor." },
-  { "id": "loretta", "name": "Loretta", "origin": "Italian", "meaning": "Laurel and honor — also tied to the holy shrine of Loreto in Italy." },
-  { "id": "mabel", "name": "Mabel", "origin": "Latin", "meaning": "Lovable — a name that says itself, simple and warm." },
-  { "id": "mae", "name": "Mae", "origin": "English", "meaning": "Pearl, or the month of May — a soft springtime name with old roots." },
-  { "id": "marlowe", "name": "Marlowe", "origin": "English", "meaning": "Driftwood and the hill by the lake — a name with quiet, watery edges." },
-  { "id": "marina", "name": "Marina", "origin": "Latin", "meaning": "Of the sea — a name carrying the rhythm of waves and salt air." },
-  { "id": "minerva", "name": "Minerva", "origin": "Latin", "meaning": "Roman goddess of wisdom, craft, and strategy — patron of artisans." },
-  { "id": "miranda", "name": "Miranda", "origin": "Latin", "meaning": "Worthy of admiration — Shakespeare invented her in The Tempest." },
-  { "id": "monica", "name": "Monica", "origin": "Latin", "meaning": "Adviser, truthful — also the patient mother of Saint Augustine." },
-  { "id": "nadine", "name": "Nadine", "origin": "French", "meaning": "Hope — the French form of Nadia, soft and quietly resolute." },
-  { "id": "octavia", "name": "Octavia", "origin": "Latin", "meaning": "Eighth — a Roman family name often given to children born in October." },
-  { "id": "ophelia", "name": "Ophelia", "origin": "Greek", "meaning": "Help and succor — Hamlet's tender, doomed young love." },
-  { "id": "paloma", "name": "Paloma", "origin": "Spanish", "meaning": "Dove — Spanish symbol of peace and tender, fluttering grace." },
-  { "id": "perla", "name": "Perla", "origin": "Italian", "meaning": "Pearl — a single iridescent word in Spanish and Italian." },
-  { "id": "rosalind", "name": "Rosalind", "origin": "Germanic", "meaning": "Tender horse, or pretty rose — Shakespeare's wittiest heroine in As You Like It." },
-  { "id": "rosemary", "name": "Rosemary", "origin": "Latin", "meaning": "Dew of the sea — the herb of remembrance and lasting devotion." },
-  { "id": "sorcha", "name": "Sorcha", "origin": "Irish", "meaning": "Bright and radiant — an old Gaelic name beloved across Ireland." },
-  { "id": "seraphina", "name": "Seraphina", "origin": "Hebrew", "meaning": "The burning ones — angels of the highest order in biblical tradition." },
-  { "id": "soleil", "name": "Soleil", "origin": "French", "meaning": "Sun — a single bright French word for warmth and daylight." },
-  { "id": "sylvie", "name": "Sylvie", "origin": "Latin", "meaning": "Of the forest — a French name of mossy, dappled woodlands." },
-  { "id": "tabitha", "name": "Tabitha", "origin": "Aramaic", "meaning": "Gazelle — graceful, swift, and quietly watchful." },
-  { "id": "tatiana", "name": "Tatiana", "origin": "Latin", "meaning": "Fairy queen — Slavic for one of Pushkin's most beloved heroines." },
-  { "id": "theodora", "name": "Theodora", "origin": "Greek", "meaning": "Gift of God — also a powerful Byzantine empress in her own right." },
-  { "id": "ursula", "name": "Ursula", "origin": "Latin", "meaning": "Little she-bear — strong, protective, with a long Christian history." },
-  { "id": "viola", "name": "Viola", "origin": "Latin", "meaning": "Violet flower — also the resourceful disguised heroine of Twelfth Night." },
-  { "id": "winifred", "name": "Winifred", "origin": "Welsh", "meaning": "Blessed peace — a Welsh saint whose holy well still draws pilgrims." },
-  { "id": "wynn", "name": "Wynn", "origin": "Welsh", "meaning": "Fair and blessed — a single, luminous Welsh syllable." },
-  { "id": "yvette", "name": "Yvette", "origin": "French", "meaning": "Yew tree, the archer's wood — feminine of Yves, strong and supple." },
-  { "id": "zelda", "name": "Zelda", "origin": "Germanic", "meaning": "Gray fighter or blessed — a vintage name with literary spirit." },
-  { "id": "alma", "name": "Alma", "origin": "Latin", "meaning": "Soul, nourishing — also the patroness of universities and learning." },
-  { "id": "annika", "name": "Annika", "origin": "Scandinavian", "meaning": "Grace — a Swedish diminutive of Anna, light and clear." },
-  { "id": "arwen", "name": "Arwen", "origin": "Welsh", "meaning": "Noble maiden — the elven princess of Tolkien's Middle-earth." },
-  { "id": "azalea", "name": "Azalea", "origin": "Greek", "meaning": "Flowering shrub of dry earth — bursting into color each spring." },
-  { "id": "briar", "name": "Briar", "origin": "English", "meaning": "Thorny rose patch — the wild, tangled beauty of the hedgerow." },
-  { "id": "calla", "name": "Calla", "origin": "Greek", "meaning": "Most beautiful — also the elegant calla lily, sculptural and pure." },
-  { "id": "cleo", "name": "Cleo", "origin": "Greek", "meaning": "Glory and pride — short for Cleopatra, who carried both in full measure." },
-  { "id": "dahlia", "name": "Dahlia", "origin": "Scandinavian", "meaning": "The dahlia flower — named for the Swedish botanist Anders Dahl." },
-  { "id": "ember", "name": "Ember", "origin": "English", "meaning": "Glowing coal — quiet warmth that holds light through the longest night." },
-  { "id": "esmeralda", "name": "Esmeralda", "origin": "Spanish", "meaning": "Emerald — the deep green gem, also the heroine of Hugo's Notre-Dame de Paris." },
-  { "id": "fleur", "name": "Fleur", "origin": "French", "meaning": "Flower — a single fragrant French word, simple and elegant." },
-  { "id": "harlow", "name": "Harlow", "origin": "English", "meaning": "Hill of stones, fortified place — a place name turned glamorous." },
-  { "id": "hattie", "name": "Hattie", "origin": "Germanic", "meaning": "Estate ruler — a homespun nickname for Harriet with vintage charm." },
-  { "id": "indie", "name": "Indie", "origin": "American", "meaning": "Independent — a free-spirited modern coinage with bohemian roots." },
-  { "id": "jessamine", "name": "Jessamine", "origin": "Persian", "meaning": "Jasmine flower — a vintage poetic form of the fragrant climbing bloom." },
-  { "id": "junia", "name": "Junia", "origin": "Latin", "meaning": "Born in June, youthful — a Roman name carried by an early apostle." },
-  { "id": "kira", "name": "Kira", "origin": "Russian", "meaning": "Sun and ruler — bright, warm, and quietly commanding." },
-  { "id": "lark", "name": "Lark", "origin": "English", "meaning": "Songbird of dawn — first to sing as the sky lightens, the soul of morning." },
-  { "id": "lottie", "name": "Lottie", "origin": "French", "meaning": "Free one — a vintage diminutive of Charlotte, warm and bright." },
-  { "id": "maren", "name": "Maren", "origin": "Latin", "meaning": "Of the sea — a soft Scandinavian form of Marina." },
-  { "id": "marisol", "name": "Marisol", "origin": "Spanish", "meaning": "Sea and sun — Spanish brightness in a single contraction." },
-  { "id": "merrick", "name": "Merrick", "origin": "Welsh", "meaning": "Ruler of the sea — a strong Welsh name with maritime weight." },
-  { "id": "mira", "name": "Mira", "origin": "Slavic", "meaning": "Peace and wonder — also Sanskrit for ocean, full of depth." },
-  { "id": "noelle", "name": "Noelle", "origin": "French", "meaning": "Christmas — a name for daughters born during the season of light." },
-  { "id": "odette", "name": "Odette", "origin": "French", "meaning": "Wealthy and song — the white swan princess of Tchaikovsky's ballet." },
-  { "id": "opal", "name": "Opal", "origin": "Sanskrit", "meaning": "Precious gem of changing fire — believed to hold the colors of all stones." },
-  { "id": "pearl", "name": "Pearl", "origin": "Latin", "meaning": "Treasure of the sea — formed slowly, in silence, around a single grain." },
-  { "id": "piper", "name": "Piper", "origin": "English", "meaning": "Flute player — once an occupational name for traveling musicians." },
-  { "id": "posy", "name": "Posy", "origin": "English", "meaning": "Small bouquet of flowers — a charming, old-fashioned English nickname." },
-  { "id": "rae", "name": "Rae", "origin": "English", "meaning": "Doe, ewe, or ray of light — a small, bright word with many gentle meanings." },
-  { "id": "reverie", "name": "Reverie", "origin": "French", "meaning": "Daydream — a French word for being beautifully, willingly lost in thought." },
-  { "id": "robin", "name": "Robin", "origin": "English", "meaning": "Bright fame — also the songbird that signals the turn toward spring." },
-  { "id": "romi", "name": "Romi", "origin": "Hebrew", "meaning": "Beloved and praised — a modern Israeli name, simple and warm." },
-  { "id": "rumi", "name": "Rumi", "origin": "Japanese", "meaning": "Beauty, or lapis lazuli — also the name of the great Persian Sufi poet." },
-  { "id": "sable", "name": "Sable", "origin": "English", "meaning": "Glossy black — a sleek and richly textured word for darkness." },
-  { "id": "sicily", "name": "Sicily", "origin": "Italian", "meaning": "From the sun-warmed Italian island of orange groves and old myths." },
-  { "id": "sky", "name": "Sky", "origin": "English", "meaning": "Sky — open, vast, and full of weather and wonder." },
-  { "id": "story", "name": "Story", "origin": "English", "meaning": "A tale told — for a child whose life will become its own narrative." },
-  { "id": "sunday", "name": "Sunday", "origin": "English", "meaning": "Day of the sun — a name for daughters born to the brightest day of the week." },
-  { "id": "suri", "name": "Suri", "origin": "Persian", "meaning": "Red rose — a soft Persian word for the deep-colored bloom." },
-  { "id": "talise", "name": "Talise", "origin": "Native American", "meaning": "Beautiful water — a flowing, lyrical name from Native traditions." },
-  { "id": "tilly", "name": "Tilly", "origin": "Germanic", "meaning": "Battle-mighty — a tender nickname for Matilda, all warmth and pluck." },
-  { "id": "tova", "name": "Tova", "origin": "Hebrew", "meaning": "Good — a name that simply states what every parent hopes for their child." },
-  { "id": "vada", "name": "Vada", "origin": "Germanic", "meaning": "Famous ruler, knowing — a vintage name with quiet authority." },
-  { "id": "wilder", "name": "Wilder", "origin": "English", "meaning": "Untamed — a name for a free spirit, unwilling to be tidied." },
-  { "id": "winter", "name": "Winter", "origin": "English", "meaning": "Born in winter — a name of cool serenity and hushed snowfall." },
-  { "id": "zinnia", "name": "Zinnia", "origin": "Latin", "meaning": "Bright zinnia flower — long-lasting and named for the botanist Zinn." },
-  { "id": "aelwen", "name": "Aelwen", "origin": "Welsh", "meaning": "Fair brow — a soft Welsh name praising the openness of a face." },
-  { "id": "althea", "name": "Althea", "origin": "Greek", "meaning": "Healing and wholesome — also the marshmallow plant used in old remedies." },
-  { "id": "amaryllis", "name": "Amaryllis", "origin": "Greek", "meaning": "Sparkling flower — the trumpet bloom celebrated in pastoral poetry." },
-  { "id": "anais", "name": "Anaïs", "origin": "Hebrew", "meaning": "Grace and favor — a French Catalan form of Anna, beloved by writers." },
-  { "id": "antonia", "name": "Antonia", "origin": "Latin", "meaning": "Priceless one — feminine of Anthony, with old Roman dignity." },
-  { "id": "araceli", "name": "Araceli", "origin": "Latin", "meaning": "Altar of heaven — a Spanish name of devotion to the Virgin Mary." },
-  { "id": "arden", "name": "Arden", "origin": "Latin", "meaning": "Burning passion, or eagle valley — also Shakespeare's enchanted forest." },
-  { "id": "ayla", "name": "Ayla", "origin": "Turkish", "meaning": "Halo of light around the moon — soft luminescence, drifting and quiet." },
-  { "id": "bay", "name": "Bay", "origin": "English", "meaning": "Reddish-brown color, or a sweet berry — a small grounded nature name." },
-  { "id": "birdie", "name": "Birdie", "origin": "English", "meaning": "Little bird — a tender pet name with old-fashioned warmth." },
-  { "id": "blossom", "name": "Blossom", "origin": "English", "meaning": "Flower bud opening — the moment of unfolding into the world." },
-  { "id": "callie", "name": "Callie", "origin": "Greek", "meaning": "Most beautiful — a sunny short form of Calliope or Caroline." },
-  { "id": "cassidy", "name": "Cassidy", "origin": "Irish", "meaning": "Curly-haired and clever — a spirited Irish surname turned given name." },
-  { "id": "celia", "name": "Celia", "origin": "Latin", "meaning": "Heaven — an old Roman family name with celestial poise." },
-  { "id": "coral", "name": "Coral", "origin": "Latin", "meaning": "Sea jewel — slow-grown beauty from the warm currents of the reef." },
-  { "id": "cosima", "name": "Cosima", "origin": "Greek", "meaning": "Order, beauty of the universe — feminine of Cosmo, cosmic in scale." },
-  { "id": "darcy", "name": "Darcy", "origin": "Irish", "meaning": "Dark one — also a famous Austen surname carrying romantic weight." },
-  { "id": "echo", "name": "Echo", "origin": "Greek", "meaning": "Reflected sound — the wood nymph who could only repeat what she heard." },
-  { "id": "elke", "name": "Elke", "origin": "Germanic", "meaning": "Noble one — a brisk, cool Frisian and Dutch form of Adelheid." },
-  { "id": "eulalia", "name": "Eulalia", "origin": "Greek", "meaning": "Sweetly speaking — an early Christian saint and patroness of sailors." },
-  { "id": "evadne", "name": "Evadne", "origin": "Greek", "meaning": "Pleasing and fortunate — a Greek mythic figure of dramatic devotion." },
-  { "id": "faye", "name": "Faye", "origin": "English", "meaning": "Fairy and loyalty — a small word with ancient otherworldly resonance." },
-  { "id": "gemma", "name": "Gemma", "origin": "Italian", "meaning": "Precious gemstone — beloved across Italy and the British Isles alike." },
-  { "id": "halcyon", "name": "Halcyon", "origin": "Greek", "meaning": "Calm — the kingfisher of legend who stilled the seas to nest." },
-  { "id": "honor", "name": "Honor", "origin": "Latin", "meaning": "Dignity, integrity — a virtue name with quiet, steady weight." },
-  { "id": "indigo", "name": "Indigo", "origin": "Greek", "meaning": "Deep blue dye from India — also a color in the rainbow's twilight." },
-  { "id": "isolde", "name": "Isolde", "origin": "Welsh", "meaning": "Fair lady — the tragic Celtic princess of the medieval love legend." },
-  { "id": "juno", "name": "Juno", "origin": "Latin", "meaning": "Queen of the heavens — Roman protector of women and marriage." },
-  { "id": "lavender", "name": "Lavender", "origin": "Latin", "meaning": "Fragrant purple flower of calm — long used to soothe sleep and dreams." },
-  { "id": "liesl", "name": "Liesl", "origin": "Germanic", "meaning": "Pledged to God — an Austrian diminutive of Elisabeth." },
-  { "id": "linnet", "name": "Linnet", "origin": "English", "meaning": "Small songbird that nests in hedges — sweet and unassuming." },
-  { "id": "lyra", "name": "Lyra", "origin": "Greek", "meaning": "The lyre, and its constellation — the harp-shape of poetry in the night sky." },
-  { "id": "maisie", "name": "Maisie", "origin": "Scottish", "meaning": "Pearl — a Scottish diminutive of Margaret with bright, simple charm." },
-  { "id": "manon", "name": "Manon", "origin": "French", "meaning": "Bitter and beloved — a French diminutive immortalized in opera." },
-  { "id": "margaux", "name": "Margaux", "origin": "French", "meaning": "Pearl — a French spelling tied to the great vineyards of Bordeaux." },
-  { "id": "meadow", "name": "Meadow", "origin": "English", "meaning": "Field of wildflowers — open, soft, full of slow afternoon light." },
-  { "id": "naia", "name": "Naia", "origin": "Basque", "meaning": "Wave — a flowing Basque name evoking water in motion." },
-  { "id": "nell", "name": "Nell", "origin": "Greek", "meaning": "Bright shining one — a vintage short form of Eleanor or Helen." },
-  { "id": "nour", "name": "Nour", "origin": "Arabic", "meaning": "Light — a luminous and beloved Arabic name for both sons and daughters." },
-  { "id": "nyx", "name": "Nyx", "origin": "Greek", "meaning": "Night — the ancient Greek goddess older than the gods themselves." },
-  { "id": "olwen", "name": "Olwen", "origin": "Welsh", "meaning": "White footprint — a Welsh maiden whose path bloomed white clovers." },
-  { "id": "pia", "name": "Pia", "origin": "Latin", "meaning": "Devout, pious — feminine of Pius, a name of quiet faith." },
-  { "id": "rosa", "name": "Rosa", "origin": "Latin", "meaning": "Rose — direct and unadorned, the flower itself stated as a name." },
-  { "id": "saskia", "name": "Saskia", "origin": "Dutch", "meaning": "Saxon, protector — beloved in the Netherlands, beloved by Rembrandt." },
-  { "id": "seren", "name": "Seren", "origin": "Welsh", "meaning": "Star — a single bright Welsh syllable lifted skyward." },
-  { "id": "solene", "name": "Solene", "origin": "French", "meaning": "Solemn and dignified — a name with quiet ceremony in its sound." },
-  { "id": "sonia", "name": "Sonia", "origin": "Slavic", "meaning": "Wisdom — a Russian and Spanish form of Sophia." },
-  { "id": "sorrel", "name": "Sorrel", "origin": "French", "meaning": "Reddish-brown, or the tangy green herb of country fields." },
-  { "id": "suki", "name": "Suki", "origin": "Japanese", "meaning": "Beloved — a tender Japanese name and a gentle English nickname for Susan." },
-  { "id": "sybil", "name": "Sybil", "origin": "Greek", "meaning": "Prophetess and oracle — the woman who could see the unfolding of fate." },
-  { "id": "tove", "name": "Tove", "origin": "Norse", "meaning": "Beautiful, like thunder — a Scandinavian name of ancient resonance." },
-  { "id": "vienna", "name": "Vienna", "origin": "Latin", "meaning": "From the city of music and old gardens at the heart of Europe." },
-  { "id": "wisteria", "name": "Wisteria", "origin": "English", "meaning": "Cascading purple vine flower — slow-growing, fragrant, and worth the wait." },
-  { "id": "yara", "name": "Yara", "origin": "Arabic", "meaning": "Small butterfly, or water lady — also a Brazilian river goddess." },
-  { "id": "zephyrine", "name": "Zephyrine", "origin": "Greek", "meaning": "West wind — soft and warm, the breath that brings the spring." }
+  {
+    "id": "amelia",
+    "name": "Amelia",
+    "origin": "Germanic",
+    "meaning": "Industrious and striving — a name carried by hard-working women across centuries."
+  },
+  {
+    "id": "olivia",
+    "name": "Olivia",
+    "origin": "Latin",
+    "meaning": "From the olive tree, an enduring symbol of peace, wisdom, and quiet strength."
+  },
+  {
+    "id": "emma",
+    "name": "Emma",
+    "origin": "Germanic",
+    "meaning": "Whole and universal — rooted in the word for the entire world embraced."
+  },
+  {
+    "id": "ava",
+    "name": "Ava",
+    "origin": "Latin",
+    "meaning": "Like a bird; a name evoking life, breath, and graceful flight."
+  },
+  {
+    "id": "sophia",
+    "name": "Sophia",
+    "origin": "Greek",
+    "meaning": "Wisdom itself — once revered as a divine quality and the patron of all knowledge."
+  },
+  {
+    "id": "isabella",
+    "name": "Isabella",
+    "origin": "Hebrew",
+    "meaning": "My God is abundance — a regal name worn by queens of Spain and Portugal."
+  },
+  {
+    "id": "mia",
+    "name": "Mia",
+    "origin": "Italian",
+    "meaning": "Mine — a tender, possessive form of love, also linked to Maria."
+  },
+  {
+    "id": "charlotte",
+    "name": "Charlotte",
+    "origin": "French",
+    "meaning": "Free woman — feminine of Charles, blending elegance with quiet independence."
+  },
+  {
+    "id": "luna",
+    "name": "Luna",
+    "origin": "Latin",
+    "meaning": "The moon — Roman goddess of night, dreams, and feminine intuition."
+  },
+  {
+    "id": "harper",
+    "name": "Harper",
+    "origin": "English",
+    "meaning": "One who plays the harp — a name once given to wandering musicians and poets."
+  },
+  {
+    "id": "evelyn",
+    "name": "Evelyn",
+    "origin": "English",
+    "meaning": "Wished-for child; longed for and dearly anticipated by those who waited."
+  },
+  {
+    "id": "abigail",
+    "name": "Abigail",
+    "origin": "Hebrew",
+    "meaning": "My father's joy — a biblical name belonging to a wise and graceful queen."
+  },
+  {
+    "id": "ella",
+    "name": "Ella",
+    "origin": "Germanic",
+    "meaning": "All, light, or fairy maiden — a luminous name of multiple gentle origins."
+  },
+  {
+    "id": "scarlett",
+    "name": "Scarlett",
+    "origin": "English",
+    "meaning": "Bright, vivid red — once an occupational name for those who dyed fine cloth."
+  },
+  {
+    "id": "grace",
+    "name": "Grace",
+    "origin": "Latin",
+    "meaning": "Divine favor and elegance of movement — a virtue made into a name."
+  },
+  {
+    "id": "chloe",
+    "name": "Chloe",
+    "origin": "Greek",
+    "meaning": "A young green shoot of springtime — an epithet of the harvest goddess Demeter."
+  },
+  {
+    "id": "camila",
+    "name": "Camila",
+    "origin": "Latin",
+    "meaning": "A young attendant at sacred ceremonies — devout, graceful, and noble."
+  },
+  {
+    "id": "penelope",
+    "name": "Penelope",
+    "origin": "Greek",
+    "meaning": "The patient weaver — Odysseus's faithful wife, wise and quietly enduring."
+  },
+  {
+    "id": "riley",
+    "name": "Riley",
+    "origin": "Irish",
+    "meaning": "Courageous and valiant — derived from a clan name meaning bravery."
+  },
+  {
+    "id": "layla",
+    "name": "Layla",
+    "origin": "Arabic",
+    "meaning": "Born of the night — a famed beauty in classical Arabic poetry and legend."
+  },
+  {
+    "id": "lily",
+    "name": "Lily",
+    "origin": "Latin",
+    "meaning": "The lily flower — a long-standing emblem of purity, renewal, and motherhood."
+  },
+  {
+    "id": "nora",
+    "name": "Nora",
+    "origin": "Latin",
+    "meaning": "Honor and light — a softer cousin of Eleanor, simple and luminous."
+  },
+  {
+    "id": "zoey",
+    "name": "Zoey",
+    "origin": "Greek",
+    "meaning": "Life itself — chosen by early Christians to mean life everlasting."
+  },
+  {
+    "id": "mila",
+    "name": "Mila",
+    "origin": "Slavic",
+    "meaning": "Gracious and dear — a tender shortening of names meaning beloved."
+  },
+  {
+    "id": "aurora",
+    "name": "Aurora",
+    "origin": "Latin",
+    "meaning": "Goddess of dawn — she who lifts the first golden light into the sky."
+  },
+  {
+    "id": "violet",
+    "name": "Violet",
+    "origin": "Latin",
+    "meaning": "The violet flower — a Victorian symbol of modesty and faithful love."
+  },
+  {
+    "id": "hazel",
+    "name": "Hazel",
+    "origin": "English",
+    "meaning": "The hazel tree — Celtic lore considered it a guardian of wisdom and protection."
+  },
+  {
+    "id": "ellie",
+    "name": "Ellie",
+    "origin": "Greek",
+    "meaning": "Bright shining one — a luminous diminutive of Eleanor and Helen."
+  },
+  {
+    "id": "nova",
+    "name": "Nova",
+    "origin": "Latin",
+    "meaning": "New — and in astronomy, a star that suddenly blazes into brilliance."
+  },
+  {
+    "id": "stella",
+    "name": "Stella",
+    "origin": "Latin",
+    "meaning": "Star — a name romanticized by poets and given to those born to shine."
+  },
+  {
+    "id": "hannah",
+    "name": "Hannah",
+    "origin": "Hebrew",
+    "meaning": "Grace and favor — the biblical mother who prayed her child into being."
+  },
+  {
+    "id": "leah",
+    "name": "Leah",
+    "origin": "Hebrew",
+    "meaning": "Weary or gentle — the tender, deeply loved matriarch of the Old Testament."
+  },
+  {
+    "id": "lucy",
+    "name": "Lucy",
+    "origin": "Latin",
+    "meaning": "Light, often given to children born at daybreak — feminine of Lucius."
+  },
+  {
+    "id": "willow",
+    "name": "Willow",
+    "origin": "English",
+    "meaning": "Slender and graceful as the willow tree — flexible, resilient, and serene."
+  },
+  {
+    "id": "ivy",
+    "name": "Ivy",
+    "origin": "English",
+    "meaning": "Faithful evergreen vine — symbol of fidelity and lasting friendship."
+  },
+  {
+    "id": "everly",
+    "name": "Everly",
+    "origin": "English",
+    "meaning": "From the wild boar meadow — a place name evoking openness and brave spirit."
+  },
+  {
+    "id": "naomi",
+    "name": "Naomi",
+    "origin": "Hebrew",
+    "meaning": "Pleasantness and delight — the wise mother-in-law who guided Ruth."
+  },
+  {
+    "id": "maya",
+    "name": "Maya",
+    "origin": "Sanskrit",
+    "meaning": "Illusion or dream — the divine creative play that shapes the visible world."
+  },
+  {
+    "id": "delilah",
+    "name": "Delilah",
+    "origin": "Hebrew",
+    "meaning": "Delicate — a biblical beauty whose name has long evoked allure and softness."
+  },
+  {
+    "id": "claire",
+    "name": "Claire",
+    "origin": "French",
+    "meaning": "Clear and bright — the kind of light that needs no embellishment."
+  },
+  {
+    "id": "aaliyah",
+    "name": "Aaliyah",
+    "origin": "Arabic",
+    "meaning": "Exalted, lofty — one who rises above and is held in high regard."
+  },
+  {
+    "id": "elena",
+    "name": "Elena",
+    "origin": "Greek",
+    "meaning": "Shining light — a soft, melodic form of Helen used across Europe."
+  },
+  {
+    "id": "aria",
+    "name": "Aria",
+    "origin": "Italian",
+    "meaning": "A solo melody in opera — air given form, meant to move the listener."
+  },
+  {
+    "id": "athena",
+    "name": "Athena",
+    "origin": "Greek",
+    "meaning": "Greek goddess of wisdom, craft, and just warfare — protector of cities."
+  },
+  {
+    "id": "iris",
+    "name": "Iris",
+    "origin": "Greek",
+    "meaning": "Rainbow goddess and divine messenger — a bridge between earth and heaven."
+  },
+  {
+    "id": "ruby",
+    "name": "Ruby",
+    "origin": "Latin",
+    "meaning": "Deep red gemstone — believed in folklore to protect the heart and inspire passion."
+  },
+  {
+    "id": "rose",
+    "name": "Rose",
+    "origin": "Latin",
+    "meaning": "The rose flower — the oldest symbol of love and beauty in the Western world."
+  },
+  {
+    "id": "alice",
+    "name": "Alice",
+    "origin": "Germanic",
+    "meaning": "Of noble kin — a name worn by saints, queens, and one curious girl in Wonderland."
+  },
+  {
+    "id": "sienna",
+    "name": "Sienna",
+    "origin": "Italian",
+    "meaning": "A warm reddish-orange earth tone, named after the rolling Tuscan city."
+  },
+  {
+    "id": "juniper",
+    "name": "Juniper",
+    "origin": "Latin",
+    "meaning": "The evergreen juniper shrub — youthful, fragrant, and quietly enduring."
+  },
+  {
+    "id": "freya",
+    "name": "Freya",
+    "origin": "Norse",
+    "meaning": "Norse goddess of love, beauty, and fertility — she who rides with cats."
+  },
+  {
+    "id": "wren",
+    "name": "Wren",
+    "origin": "English",
+    "meaning": "A small, lively songbird — long considered the king of birds in folklore."
+  },
+  {
+    "id": "clara",
+    "name": "Clara",
+    "origin": "Latin",
+    "meaning": "Bright and clear — beloved in romantic music, especially by Schumann."
+  },
+  {
+    "id": "audrey",
+    "name": "Audrey",
+    "origin": "English",
+    "meaning": "Noble strength — quiet, dignified power, made famous by Audrey Hepburn."
+  },
+  {
+    "id": "june",
+    "name": "June",
+    "origin": "Latin",
+    "meaning": "Young; born in summer — named after the Roman goddess Juno's month."
+  },
+  {
+    "id": "esme",
+    "name": "Esme",
+    "origin": "French",
+    "meaning": "Beloved and esteemed — used by Salinger for one of his most graceful characters."
+  },
+  {
+    "id": "sage",
+    "name": "Sage",
+    "origin": "Latin",
+    "meaning": "Wise, and the healing herb of long life — a name with both calm and clarity."
+  },
+  {
+    "id": "celeste",
+    "name": "Celeste",
+    "origin": "Latin",
+    "meaning": "Heavenly — belonging to the sky and the soft music of the spheres."
+  },
+  {
+    "id": "daisy",
+    "name": "Daisy",
+    "origin": "English",
+    "meaning": "Day's eye — the cheerful flower that opens with the first light of morning."
+  },
+  {
+    "id": "eliza",
+    "name": "Eliza",
+    "origin": "Hebrew",
+    "meaning": "Pledged to God — a graceful, literary form of Elizabeth."
+  },
+  {
+    "id": "rosalie",
+    "name": "Rosalie",
+    "origin": "Latin",
+    "meaning": "Of the rose garden — soft, romantic, and rooted in old French poetry."
+  },
+  {
+    "id": "matilda",
+    "name": "Matilda",
+    "origin": "Germanic",
+    "meaning": "Mighty in battle — a name worn by medieval queens and a famously bookish girl."
+  },
+  {
+    "id": "millie",
+    "name": "Millie",
+    "origin": "Germanic",
+    "meaning": "Gentle strength — a tender form of Mildred or Millicent."
+  },
+  {
+    "id": "thea",
+    "name": "Thea",
+    "origin": "Greek",
+    "meaning": "Goddess and divine gift — the Titaness of light and shining things."
+  },
+  {
+    "id": "anya",
+    "name": "Anya",
+    "origin": "Slavic",
+    "meaning": "Grace and favor — a Slavic and Russian form of Anna."
+  },
+  {
+    "id": "lila",
+    "name": "Lila",
+    "origin": "Sanskrit",
+    "meaning": "The divine play of creation — also night and the lilac flower."
+  },
+  {
+    "id": "bella",
+    "name": "Bella",
+    "origin": "Italian",
+    "meaning": "Beautiful — a single bright word that needs no further explanation."
+  },
+  {
+    "id": "zara",
+    "name": "Zara",
+    "origin": "Arabic",
+    "meaning": "Radiance and a blooming flower — a name that suggests dawn unfolding."
+  },
+  {
+    "id": "amara",
+    "name": "Amara",
+    "origin": "Igbo",
+    "meaning": "Grace — also bitter in Latin and eternal in Sanskrit, layered with meaning."
+  },
+  {
+    "id": "anika",
+    "name": "Anika",
+    "origin": "Sanskrit",
+    "meaning": "Graceful and brilliant — also a Slavic diminutive of Anna."
+  },
+  {
+    "id": "saoirse",
+    "name": "Saoirse",
+    "origin": "Irish",
+    "meaning": "Freedom — a modern Irish name born during the country's struggle for independence."
+  },
+  {
+    "id": "niamh",
+    "name": "Niamh",
+    "origin": "Irish",
+    "meaning": "Bright and radiant — a legendary princess of Tír na nÓg, the land of youth."
+  },
+  {
+    "id": "siobhan",
+    "name": "Siobhan",
+    "origin": "Irish",
+    "meaning": "God is gracious — the lyrical Irish form of Joan."
+  },
+  {
+    "id": "maeve",
+    "name": "Maeve",
+    "origin": "Irish",
+    "meaning": "She who intoxicates — a fierce Celtic warrior queen of myth."
+  },
+  {
+    "id": "fiona",
+    "name": "Fiona",
+    "origin": "Gaelic",
+    "meaning": "Fair and white — a literary name coined in the romantic Highland tradition."
+  },
+  {
+    "id": "rowan",
+    "name": "Rowan",
+    "origin": "Gaelic",
+    "meaning": "Little redhead, or the rowan tree — believed to ward off harm in Celtic lore."
+  },
+  {
+    "id": "imogen",
+    "name": "Imogen",
+    "origin": "Celtic",
+    "meaning": "Beloved daughter — first appearing in a Shakespeare play through a printer's twist."
+  },
+  {
+    "id": "tess",
+    "name": "Tess",
+    "origin": "Greek",
+    "meaning": "The harvester who reaps what she has sown — strong and grounded in nature."
+  },
+  {
+    "id": "elise",
+    "name": "Elise",
+    "origin": "Hebrew",
+    "meaning": "God is my oath — immortalized in Beethoven's tender Für Elise."
+  },
+  {
+    "id": "margot",
+    "name": "Margot",
+    "origin": "French",
+    "meaning": "Pearl — a French form prized for its quiet, vintage elegance."
+  },
+  {
+    "id": "colette",
+    "name": "Colette",
+    "origin": "French",
+    "meaning": "Victory of the people — also the pen name of one of France's great women writers."
+  },
+  {
+    "id": "simone",
+    "name": "Simone",
+    "origin": "Hebrew",
+    "meaning": "She has heard — a name carried by philosophers and saints alike."
+  },
+  {
+    "id": "elodie",
+    "name": "Elodie",
+    "origin": "French",
+    "meaning": "Foreign riches — a name that hints at distant treasures and rare beauty."
+  },
+  {
+    "id": "amelie",
+    "name": "Amelie",
+    "origin": "French",
+    "meaning": "Hardworking and striving — softened in French to feel both whimsical and warm."
+  },
+  {
+    "id": "louise",
+    "name": "Louise",
+    "origin": "French",
+    "meaning": "Renowned warrior — feminine of Louis, worn by queens and quiet revolutionaries."
+  },
+  {
+    "id": "noemie",
+    "name": "Noemie",
+    "origin": "Hebrew",
+    "meaning": "Pleasantness — the French form of Naomi, lyrical and bright."
+  },
+  {
+    "id": "vivienne",
+    "name": "Vivienne",
+    "origin": "French",
+    "meaning": "Alive and full of life — a name with French elegance and a literary edge."
+  },
+  {
+    "id": "celine",
+    "name": "Celine",
+    "origin": "Latin",
+    "meaning": "Heavenly — a French form of Celia tied to the night sky."
+  },
+  {
+    "id": "florence",
+    "name": "Florence",
+    "origin": "Latin",
+    "meaning": "Flourishing and in bloom — also the Italian city of Renaissance light."
+  },
+  {
+    "id": "beatrice",
+    "name": "Beatrice",
+    "origin": "Latin",
+    "meaning": "She who brings happiness — Dante's guide through paradise in The Divine Comedy."
+  },
+  {
+    "id": "lucia",
+    "name": "Lucia",
+    "origin": "Latin",
+    "meaning": "Light — celebrated in Italy and Sweden in winter festivals of candles."
+  },
+  {
+    "id": "valentina",
+    "name": "Valentina",
+    "origin": "Latin",
+    "meaning": "Strong, vigorous, and in good health — feminine of Valentine."
+  },
+  {
+    "id": "isla",
+    "name": "Isla",
+    "origin": "Scottish",
+    "meaning": "From the Scottish river Islay — quiet, flowing, and softly poetic."
+  },
+  {
+    "id": "olive",
+    "name": "Olive",
+    "origin": "Latin",
+    "meaning": "The olive tree — symbol of peace, healing, and lasting friendship."
+  },
+  {
+    "id": "elsie",
+    "name": "Elsie",
+    "origin": "Scottish",
+    "meaning": "Pledged to God — a Scottish pet form of Elizabeth, warm and old-fashioned."
+  },
+  {
+    "id": "phoebe",
+    "name": "Phoebe",
+    "origin": "Greek",
+    "meaning": "Bright and radiant — a Titaness of the moon and prophecy."
+  },
+  {
+    "id": "rhea",
+    "name": "Rhea",
+    "origin": "Greek",
+    "meaning": "Flowing — Titaness mother of the gods and the source of all rivers."
+  },
+  {
+    "id": "selene",
+    "name": "Selene",
+    "origin": "Greek",
+    "meaning": "Greek goddess of the moon — drawn nightly across the sky in her silver chariot."
+  },
+  {
+    "id": "calliope",
+    "name": "Calliope",
+    "origin": "Greek",
+    "meaning": "Beautiful voice — the muse of epic poetry, mother of Orpheus."
+  },
+  {
+    "id": "cassia",
+    "name": "Cassia",
+    "origin": "Greek",
+    "meaning": "Sweet cinnamon — a fragrant spice and an ancient Mediterranean herb of warmth."
+  },
+  {
+    "id": "demetra",
+    "name": "Demetra",
+    "origin": "Greek",
+    "meaning": "Earth mother — goddess of the harvest who renews the world each spring."
+  },
+  {
+    "id": "artemis",
+    "name": "Artemis",
+    "origin": "Greek",
+    "meaning": "Goddess of the moon, the hunt, and wild places — fierce, free, and pure."
+  },
+  {
+    "id": "ariadne",
+    "name": "Ariadne",
+    "origin": "Greek",
+    "meaning": "Most holy — the princess whose thread guided Theseus from the labyrinth."
+  },
+  {
+    "id": "evangeline",
+    "name": "Evangeline",
+    "origin": "Greek",
+    "meaning": "Bearer of good news — a romantic name made famous by Longfellow's poem."
+  },
+  {
+    "id": "anastasia",
+    "name": "Anastasia",
+    "origin": "Greek",
+    "meaning": "Resurrection and rebirth — a name of new beginnings and fresh hope."
+  },
+  {
+    "id": "xanthe",
+    "name": "Xanthe",
+    "origin": "Greek",
+    "meaning": "Golden, yellow-haired — used by ancient Greeks for those touched by the sun."
+  },
+  {
+    "id": "zoe",
+    "name": "Zoe",
+    "origin": "Greek",
+    "meaning": "Life — a name given since antiquity to celebrate the gift of being."
+  },
+  {
+    "id": "talia",
+    "name": "Talia",
+    "origin": "Hebrew",
+    "meaning": "Dew from heaven — soft, fresh, and tied to the gentle quiet of dawn."
+  },
+  {
+    "id": "noa",
+    "name": "Noa",
+    "origin": "Hebrew",
+    "meaning": "Movement and motion — one of the bold daughters who claimed their inheritance."
+  },
+  {
+    "id": "yael",
+    "name": "Yael",
+    "origin": "Hebrew",
+    "meaning": "A mountain goat that climbs higher — symbol of strength and ascent."
+  },
+  {
+    "id": "shira",
+    "name": "Shira",
+    "origin": "Hebrew",
+    "meaning": "Song and poetry — a name woven into prayer and celebration."
+  },
+  {
+    "id": "tamar",
+    "name": "Tamar",
+    "origin": "Hebrew",
+    "meaning": "The date palm tree — tall, fruitful, and rooted deep in the earth."
+  },
+  {
+    "id": "rivka",
+    "name": "Rivka",
+    "origin": "Hebrew",
+    "meaning": "To bind, to join — the Hebrew form of Rebecca, matriarch of the covenant."
+  },
+  {
+    "id": "miriam",
+    "name": "Miriam",
+    "origin": "Hebrew",
+    "meaning": "Sea of bitterness made sweet — beloved sister of Moses and a song-leader."
+  },
+  {
+    "id": "ada",
+    "name": "Ada",
+    "origin": "Germanic",
+    "meaning": "Noble and happy — also the name of the world's first computer programmer."
+  },
+  {
+    "id": "esther",
+    "name": "Esther",
+    "origin": "Persian",
+    "meaning": "Star — the brave biblical queen who saved her people from destruction."
+  },
+  {
+    "id": "rania",
+    "name": "Rania",
+    "origin": "Arabic",
+    "meaning": "Queen, gazing — a regal name shared by the modern Queen of Jordan."
+  },
+  {
+    "id": "yasmin",
+    "name": "Yasmin",
+    "origin": "Persian",
+    "meaning": "The jasmine flower — beloved across Persia for its sweet, drifting scent."
+  },
+  {
+    "id": "leila",
+    "name": "Leila",
+    "origin": "Arabic",
+    "meaning": "Born at night — the dark-haired heroine of Persian and Arabic love poetry."
+  },
+  {
+    "id": "noor",
+    "name": "Noor",
+    "origin": "Arabic",
+    "meaning": "Light — pure and luminous, a name woven through Quranic verse."
+  },
+  {
+    "id": "amira",
+    "name": "Amira",
+    "origin": "Arabic",
+    "meaning": "Princess and one who commands — a name carrying quiet authority."
+  },
+  {
+    "id": "soraya",
+    "name": "Soraya",
+    "origin": "Persian",
+    "meaning": "The Pleiades star cluster — a constellation of seven shining sisters."
+  },
+  {
+    "id": "zaina",
+    "name": "Zaina",
+    "origin": "Arabic",
+    "meaning": "Beauty and grace — one who adorns and is adorned."
+  },
+  {
+    "id": "anaya",
+    "name": "Anaya",
+    "origin": "Sanskrit",
+    "meaning": "Caring and protected — the name suggests being utterly looked after."
+  },
+  {
+    "id": "kiara",
+    "name": "Kiara",
+    "origin": "Italian",
+    "meaning": "Bright and clear — a modern blend of Chiara with international warmth."
+  },
+  {
+    "id": "diya",
+    "name": "Diya",
+    "origin": "Sanskrit",
+    "meaning": "A small clay lamp — light kindled in the darkness, given as offering."
+  },
+  {
+    "id": "asha",
+    "name": "Asha",
+    "origin": "Sanskrit",
+    "meaning": "Hope and wish — also Persian for truth and right order in the world."
+  },
+  {
+    "id": "indira",
+    "name": "Indira",
+    "origin": "Sanskrit",
+    "meaning": "Beauty — an epithet of Lakshmi, goddess of fortune and abundance."
+  },
+  {
+    "id": "priya",
+    "name": "Priya",
+    "origin": "Sanskrit",
+    "meaning": "Beloved — a name spoken often in Sanskrit poetry as the dearest of all."
+  },
+  {
+    "id": "sita",
+    "name": "Sita",
+    "origin": "Sanskrit",
+    "meaning": "Furrow in the earth — goddess of harvest and devoted wife of Rama."
+  },
+  {
+    "id": "kavya",
+    "name": "Kavya",
+    "origin": "Sanskrit",
+    "meaning": "Poetry — the elevated literary art of classical Indian tradition."
+  },
+  {
+    "id": "meera",
+    "name": "Meera",
+    "origin": "Sanskrit",
+    "meaning": "Prosperous — the 16th-century mystic poet who sang her devotion to Krishna."
+  },
+  {
+    "id": "uma",
+    "name": "Uma",
+    "origin": "Sanskrit",
+    "meaning": "Tranquility — a name of the goddess Parvati, consort of Shiva."
+  },
+  {
+    "id": "veda",
+    "name": "Veda",
+    "origin": "Sanskrit",
+    "meaning": "Sacred knowledge — the ancient hymns at the root of Hindu wisdom."
+  },
+  {
+    "id": "aiko",
+    "name": "Aiko",
+    "origin": "Japanese",
+    "meaning": "Beloved child — a name written with the characters for love and child."
+  },
+  {
+    "id": "hana",
+    "name": "Hana",
+    "origin": "Japanese",
+    "meaning": "Flower — also meaning grace in Hebrew and happiness in Korean."
+  },
+  {
+    "id": "yuki",
+    "name": "Yuki",
+    "origin": "Japanese",
+    "meaning": "Snow, or happiness — quiet, pure, and deeply connected to the seasons."
+  },
+  {
+    "id": "sakura",
+    "name": "Sakura",
+    "origin": "Japanese",
+    "meaning": "Cherry blossom — Japan's symbol of fleeting, exquisite beauty."
+  },
+  {
+    "id": "akari",
+    "name": "Akari",
+    "origin": "Japanese",
+    "meaning": "Soft light or brightness — the warmth of a lantern at evening."
+  },
+  {
+    "id": "mei",
+    "name": "Mei",
+    "origin": "Chinese",
+    "meaning": "Beautiful, or plum blossom — a flower that blooms in late winter cold."
+  },
+  {
+    "id": "lin",
+    "name": "Lin",
+    "origin": "Chinese",
+    "meaning": "Forest, or fine jade — a name suggesting depth and quiet refinement."
+  },
+  {
+    "id": "xiulan",
+    "name": "Xiulan",
+    "origin": "Chinese",
+    "meaning": "Elegant orchid — a flower long associated with refined character."
+  },
+  {
+    "id": "soo",
+    "name": "Soo",
+    "origin": "Korean",
+    "meaning": "Excellent and long-lived — a name wishing both quality and length of days."
+  },
+  {
+    "id": "haneul",
+    "name": "Haneul",
+    "origin": "Korean",
+    "meaning": "Sky — wide, open, and full of possibility."
+  },
+  {
+    "id": "thandi",
+    "name": "Thandi",
+    "origin": "Zulu",
+    "meaning": "Beloved — a tender South African name spoken in close affection."
+  },
+  {
+    "id": "zola",
+    "name": "Zola",
+    "origin": "Italian",
+    "meaning": "Earth — a small piece of ground, also a celebrated literary surname."
+  },
+  {
+    "id": "ayanna",
+    "name": "Ayanna",
+    "origin": "Swahili",
+    "meaning": "Beautiful flower — bright and blooming with East African warmth."
+  },
+  {
+    "id": "imani",
+    "name": "Imani",
+    "origin": "Swahili",
+    "meaning": "Faith — one of the seven principles celebrated in Kwanzaa."
+  },
+  {
+    "id": "amani",
+    "name": "Amani",
+    "origin": "Swahili",
+    "meaning": "Peace — a hopeful name spoken across East Africa and the Arabic world."
+  },
+  {
+    "id": "zuri",
+    "name": "Zuri",
+    "origin": "Swahili",
+    "meaning": "Beautiful — a clear, joyful celebration of who someone already is."
+  },
+  {
+    "id": "nia",
+    "name": "Nia",
+    "origin": "Swahili",
+    "meaning": "Purpose and intention — a Kwanzaa principle of living with direction."
+  },
+  {
+    "id": "kenya",
+    "name": "Kenya",
+    "origin": "African",
+    "meaning": "Mountain of whiteness — named for the snow-capped peak at the equator."
+  },
+  {
+    "id": "jada",
+    "name": "Jada",
+    "origin": "Hebrew",
+    "meaning": "He knows, also a precious green stone — wisdom carried in beauty."
+  },
+  {
+    "id": "zaria",
+    "name": "Zaria",
+    "origin": "Slavic",
+    "meaning": "Sunrise and princess — Slavic goddess of dawn and morning star."
+  },
+  {
+    "id": "kinsley",
+    "name": "Kinsley",
+    "origin": "English",
+    "meaning": "From the king's meadow — open fields and quiet noble roots."
+  },
+  {
+    "id": "raelynn",
+    "name": "Raelynn",
+    "origin": "American",
+    "meaning": "Wise protector by the lake — a modern blending of Rae and Lynn."
+  },
+  {
+    "id": "brooklyn",
+    "name": "Brooklyn",
+    "origin": "Dutch",
+    "meaning": "Pretty brook — also the name of the New York borough rich in story."
+  },
+  {
+    "id": "skylar",
+    "name": "Skylar",
+    "origin": "Dutch",
+    "meaning": "Scholar and sky — a name evoking both bright minds and open horizons."
+  },
+  {
+    "id": "presley",
+    "name": "Presley",
+    "origin": "English",
+    "meaning": "From the priest's meadow — a quiet, sacred clearing in the countryside."
+  },
+  {
+    "id": "everleigh",
+    "name": "Everleigh",
+    "origin": "English",
+    "meaning": "Boar meadow — wild, brave, and rooted in the rolling English countryside."
+  },
+  {
+    "id": "remi",
+    "name": "Remi",
+    "origin": "French",
+    "meaning": "Oarsman, or remedy — a name suggesting both motion and healing."
+  },
+  {
+    "id": "sloane",
+    "name": "Sloane",
+    "origin": "Irish",
+    "meaning": "Warrior and raider — sleek strength wrapped in a single syllable."
+  },
+  {
+    "id": "blake",
+    "name": "Blake",
+    "origin": "English",
+    "meaning": "Both dark and fair — a name carrying its own quiet contradiction."
+  },
+  {
+    "id": "quinn",
+    "name": "Quinn",
+    "origin": "Irish",
+    "meaning": "Wise and intelligent — descended from a Gaelic word for counsel."
+  },
+  {
+    "id": "marigold",
+    "name": "Marigold",
+    "origin": "English",
+    "meaning": "Mary's gold — a sun-bright flower long offered to the Virgin Mary."
+  },
+  {
+    "id": "magnolia",
+    "name": "Magnolia",
+    "origin": "Latin",
+    "meaning": "The magnolia flower — ancient, fragrant, and symbol of resilient beauty."
+  },
+  {
+    "id": "poppy",
+    "name": "Poppy",
+    "origin": "Latin",
+    "meaning": "The bright red wildflower — emblem of remembrance and quiet sleep."
+  },
+  {
+    "id": "primrose",
+    "name": "Primrose",
+    "origin": "English",
+    "meaning": "First rose of spring — among the earliest flowers to greet the year."
+  },
+  {
+    "id": "fern",
+    "name": "Fern",
+    "origin": "English",
+    "meaning": "Green plant of forests — secret and ancient, unfurling in the shade."
+  },
+  {
+    "id": "linnea",
+    "name": "Linnea",
+    "origin": "Swedish",
+    "meaning": "Twin flower — the favorite small bloom of Carl Linnaeus, the great botanist."
+  },
+  {
+    "id": "astrid",
+    "name": "Astrid",
+    "origin": "Norse",
+    "meaning": "Divinely beautiful — a name carried by Scandinavian queens."
+  },
+  {
+    "id": "saga",
+    "name": "Saga",
+    "origin": "Norse",
+    "meaning": "Story — also a Norse seer goddess who sees and tells what is to come."
+  },
+  {
+    "id": "sigrid",
+    "name": "Sigrid",
+    "origin": "Norse",
+    "meaning": "Beautiful victory — Old Norse strength married to grace."
+  },
+  {
+    "id": "ingrid",
+    "name": "Ingrid",
+    "origin": "Norse",
+    "meaning": "Beautiful and beloved — devoted to the Norse god Ing of fertility and peace."
+  },
+  {
+    "id": "elin",
+    "name": "Elin",
+    "origin": "Welsh",
+    "meaning": "Bright and shining — the Welsh and Scandinavian form of Helen."
+  },
+  {
+    "id": "cerys",
+    "name": "Cerys",
+    "origin": "Welsh",
+    "meaning": "Love — a softly spoken Welsh declaration in a single name."
+  },
+  {
+    "id": "ffion",
+    "name": "Ffion",
+    "origin": "Welsh",
+    "meaning": "The foxglove flower — tall, purple, and quietly poisonous in old herbal lore."
+  },
+  {
+    "id": "rhiannon",
+    "name": "Rhiannon",
+    "origin": "Welsh",
+    "meaning": "Great queen — the Welsh goddess who rides a horse no one can catch."
+  },
+  {
+    "id": "bronwen",
+    "name": "Bronwen",
+    "origin": "Welsh",
+    "meaning": "Fair and pure — a soft, ancient Welsh name for a gentle nature."
+  },
+  {
+    "id": "gwen",
+    "name": "Gwen",
+    "origin": "Welsh",
+    "meaning": "White, blessed, and holy — the root of many Welsh names of light."
+  },
+  {
+    "id": "carys",
+    "name": "Carys",
+    "origin": "Welsh",
+    "meaning": "Love — a modern Welsh name from the older word for cherished one."
+  },
+  {
+    "id": "morgan",
+    "name": "Morgan",
+    "origin": "Welsh",
+    "meaning": "Sea-born — also the powerful enchantress of Arthurian legend."
+  },
+  {
+    "id": "tegan",
+    "name": "Tegan",
+    "origin": "Welsh",
+    "meaning": "Lovely and fair — a small, fond Welsh word made into a name."
+  },
+  {
+    "id": "anwen",
+    "name": "Anwen",
+    "origin": "Welsh",
+    "meaning": "Very beautiful — a name that simply states the obvious affection."
+  },
+  {
+    "id": "etta",
+    "name": "Etta",
+    "origin": "Germanic",
+    "meaning": "Ruler of the home — a vintage diminutive of Henrietta and Loretta."
+  },
+  {
+    "id": "frida",
+    "name": "Frida",
+    "origin": "Germanic",
+    "meaning": "Peace and the beloved — borne by the painter who turned pain into color."
+  },
+  {
+    "id": "greta",
+    "name": "Greta",
+    "origin": "Germanic",
+    "meaning": "Pearl — a German diminutive of Margaret, plain-spoken and luminous."
+  },
+  {
+    "id": "heidi",
+    "name": "Heidi",
+    "origin": "Germanic",
+    "meaning": "Of noble kin — forever tied to the Alpine girl of Johanna Spyri's story."
+  },
+  {
+    "id": "klara",
+    "name": "Klara",
+    "origin": "Germanic",
+    "meaning": "Bright and clear — a Central European form of Clara."
+  },
+  {
+    "id": "lena",
+    "name": "Lena",
+    "origin": "Greek",
+    "meaning": "Bright shining light — a soft form of Helen and Magdalena."
+  },
+  {
+    "id": "marlena",
+    "name": "Marlena",
+    "origin": "Germanic",
+    "meaning": "From the high tower — a Slavic form of Magdalena with quiet dignity."
+  },
+  {
+    "id": "petra",
+    "name": "Petra",
+    "origin": "Greek",
+    "meaning": "Stone, rock — feminine of Peter, also a rose-colored ancient city in Jordan."
+  },
+  {
+    "id": "renata",
+    "name": "Renata",
+    "origin": "Latin",
+    "meaning": "Reborn — a name of fresh starts and renewed hope."
+  },
+  {
+    "id": "serena",
+    "name": "Serena",
+    "origin": "Latin",
+    "meaning": "Calm and serene — a name as quiet as still water at dusk."
+  },
+  {
+    "id": "tamsin",
+    "name": "Tamsin",
+    "origin": "Cornish",
+    "meaning": "Twin — a Cornish form of Thomasina, soft and old-fashioned."
+  },
+  {
+    "id": "vesna",
+    "name": "Vesna",
+    "origin": "Slavic",
+    "meaning": "Slavic goddess of spring — herald of new growth and warmer days."
+  },
+  {
+    "id": "irina",
+    "name": "Irina",
+    "origin": "Greek",
+    "meaning": "Peace — a Russian and Greek name carrying centuries of devotion."
+  },
+  {
+    "id": "natalia",
+    "name": "Natalia",
+    "origin": "Latin",
+    "meaning": "Born on Christmas day — from the Latin word for the Lord's birthday."
+  },
+  {
+    "id": "katya",
+    "name": "Katya",
+    "origin": "Greek",
+    "meaning": "Pure — a tender Russian diminutive of Katherine."
+  },
+  {
+    "id": "nadia",
+    "name": "Nadia",
+    "origin": "Slavic",
+    "meaning": "Hope — a name spoken across many Slavic and Arabic-speaking lands."
+  },
+  {
+    "id": "sasha",
+    "name": "Sasha",
+    "origin": "Greek",
+    "meaning": "Defender of mankind — a Russian short form of Alexander or Alexandra."
+  },
+  {
+    "id": "vera",
+    "name": "Vera",
+    "origin": "Slavic",
+    "meaning": "Faith and truth — a name that promises steadiness and belief."
+  },
+  {
+    "id": "yana",
+    "name": "Yana",
+    "origin": "Slavic",
+    "meaning": "God is gracious — a Slavic feminine of John."
+  },
+  {
+    "id": "magda",
+    "name": "Magda",
+    "origin": "Hebrew",
+    "meaning": "From Magdala, the tower — short for Magdalena, full of quiet weight."
+  },
+  {
+    "id": "agnes",
+    "name": "Agnes",
+    "origin": "Greek",
+    "meaning": "Pure and holy — an early Christian saint and patron of young girls."
+  },
+  {
+    "id": "blythe",
+    "name": "Blythe",
+    "origin": "English",
+    "meaning": "Joyful and carefree — a Middle English word for cheerful spirit."
+  },
+  {
+    "id": "bryony",
+    "name": "Bryony",
+    "origin": "Greek",
+    "meaning": "A climbing vine — a botanical name with old-world charm."
+  },
+  {
+    "id": "cordelia",
+    "name": "Cordelia",
+    "origin": "Latin",
+    "meaning": "Heart and daughter of the sea — Lear's loyal, truthful youngest daughter."
+  },
+  {
+    "id": "delphine",
+    "name": "Delphine",
+    "origin": "Greek",
+    "meaning": "From Delphi, place of the oracle — also linked to the dolphin."
+  },
+  {
+    "id": "edith",
+    "name": "Edith",
+    "origin": "English",
+    "meaning": "Prosperous in war — once worn by Anglo-Saxon queens and abbesses."
+  },
+  {
+    "id": "eleanora",
+    "name": "Eleanora",
+    "origin": "Greek",
+    "meaning": "Bright shining one — an elaborate, lyrical form of Eleanor."
+  },
+  {
+    "id": "estella",
+    "name": "Estella",
+    "origin": "Latin",
+    "meaning": "Star — Dickens's distant, glittering heroine of Great Expectations."
+  },
+  {
+    "id": "francesca",
+    "name": "Francesca",
+    "origin": "Italian",
+    "meaning": "Free one, from France — feminine of Francis with Italian warmth."
+  },
+  {
+    "id": "genevieve",
+    "name": "Genevieve",
+    "origin": "French",
+    "meaning": "Tribe woman — patron saint of Paris, who kept her city safe by faith."
+  },
+  {
+    "id": "georgia",
+    "name": "Georgia",
+    "origin": "Greek",
+    "meaning": "Worker of the earth — a feminine form of George, grounded and honest."
+  },
+  {
+    "id": "harriet",
+    "name": "Harriet",
+    "origin": "Germanic",
+    "meaning": "Ruler of the home — a sturdy, capable name with Victorian charm."
+  },
+  {
+    "id": "henrietta",
+    "name": "Henrietta",
+    "origin": "Germanic",
+    "meaning": "Estate ruler — feminine of Henry, with old-fashioned poise."
+  },
+  {
+    "id": "ines",
+    "name": "Ines",
+    "origin": "Spanish",
+    "meaning": "Pure and chaste — a Spanish and Portuguese form of Agnes."
+  },
+  {
+    "id": "isadora",
+    "name": "Isadora",
+    "origin": "Greek",
+    "meaning": "Gift of the goddess Isis — borne by the dancer who reinvented movement."
+  },
+  {
+    "id": "josephine",
+    "name": "Josephine",
+    "origin": "Hebrew",
+    "meaning": "God will increase — feminine of Joseph and worn by an empress of France."
+  },
+  {
+    "id": "katarina",
+    "name": "Katarina",
+    "origin": "Greek",
+    "meaning": "Pure — a Slavic and Scandinavian form of Katherine."
+  },
+  {
+    "id": "leonora",
+    "name": "Leonora",
+    "origin": "Greek",
+    "meaning": "Light and compassion — a romantic operatic form of Eleanor."
+  },
+  {
+    "id": "loretta",
+    "name": "Loretta",
+    "origin": "Italian",
+    "meaning": "Laurel and honor — also tied to the holy shrine of Loreto in Italy."
+  },
+  {
+    "id": "mabel",
+    "name": "Mabel",
+    "origin": "Latin",
+    "meaning": "Lovable — a name that says itself, simple and warm."
+  },
+  {
+    "id": "mae",
+    "name": "Mae",
+    "origin": "English",
+    "meaning": "Pearl, or the month of May — a soft springtime name with old roots."
+  },
+  {
+    "id": "marlowe",
+    "name": "Marlowe",
+    "origin": "English",
+    "meaning": "Driftwood and the hill by the lake — a name with quiet, watery edges."
+  },
+  {
+    "id": "marina",
+    "name": "Marina",
+    "origin": "Latin",
+    "meaning": "Of the sea — a name carrying the rhythm of waves and salt air."
+  },
+  {
+    "id": "minerva",
+    "name": "Minerva",
+    "origin": "Latin",
+    "meaning": "Roman goddess of wisdom, craft, and strategy — patron of artisans."
+  },
+  {
+    "id": "miranda",
+    "name": "Miranda",
+    "origin": "Latin",
+    "meaning": "Worthy of admiration — Shakespeare invented her in The Tempest."
+  },
+  {
+    "id": "monica",
+    "name": "Monica",
+    "origin": "Latin",
+    "meaning": "Adviser, truthful — also the patient mother of Saint Augustine."
+  },
+  {
+    "id": "nadine",
+    "name": "Nadine",
+    "origin": "French",
+    "meaning": "Hope — the French form of Nadia, soft and quietly resolute."
+  },
+  {
+    "id": "octavia",
+    "name": "Octavia",
+    "origin": "Latin",
+    "meaning": "Eighth — a Roman family name often given to children born in October."
+  },
+  {
+    "id": "ophelia",
+    "name": "Ophelia",
+    "origin": "Greek",
+    "meaning": "Help and succor — Hamlet's tender, doomed young love."
+  },
+  {
+    "id": "paloma",
+    "name": "Paloma",
+    "origin": "Spanish",
+    "meaning": "Dove — Spanish symbol of peace and tender, fluttering grace."
+  },
+  {
+    "id": "perla",
+    "name": "Perla",
+    "origin": "Italian",
+    "meaning": "Pearl — a single iridescent word in Spanish and Italian."
+  },
+  {
+    "id": "rosalind",
+    "name": "Rosalind",
+    "origin": "Germanic",
+    "meaning": "Tender horse, or pretty rose — Shakespeare's wittiest heroine in As You Like It."
+  },
+  {
+    "id": "rosemary",
+    "name": "Rosemary",
+    "origin": "Latin",
+    "meaning": "Dew of the sea — the herb of remembrance and lasting devotion."
+  },
+  {
+    "id": "sorcha",
+    "name": "Sorcha",
+    "origin": "Irish",
+    "meaning": "Bright and radiant — an old Gaelic name beloved across Ireland."
+  },
+  {
+    "id": "seraphina",
+    "name": "Seraphina",
+    "origin": "Hebrew",
+    "meaning": "The burning ones — angels of the highest order in biblical tradition."
+  },
+  {
+    "id": "soleil",
+    "name": "Soleil",
+    "origin": "French",
+    "meaning": "Sun — a single bright French word for warmth and daylight."
+  },
+  {
+    "id": "sylvie",
+    "name": "Sylvie",
+    "origin": "Latin",
+    "meaning": "Of the forest — a French name of mossy, dappled woodlands."
+  },
+  {
+    "id": "tabitha",
+    "name": "Tabitha",
+    "origin": "Aramaic",
+    "meaning": "Gazelle — graceful, swift, and quietly watchful."
+  },
+  {
+    "id": "tatiana",
+    "name": "Tatiana",
+    "origin": "Latin",
+    "meaning": "Fairy queen — Slavic for one of Pushkin's most beloved heroines."
+  },
+  {
+    "id": "theodora",
+    "name": "Theodora",
+    "origin": "Greek",
+    "meaning": "Gift of God — also a powerful Byzantine empress in her own right."
+  },
+  {
+    "id": "ursula",
+    "name": "Ursula",
+    "origin": "Latin",
+    "meaning": "Little she-bear — strong, protective, with a long Christian history."
+  },
+  {
+    "id": "viola",
+    "name": "Viola",
+    "origin": "Latin",
+    "meaning": "Violet flower — also the resourceful disguised heroine of Twelfth Night."
+  },
+  {
+    "id": "winifred",
+    "name": "Winifred",
+    "origin": "Welsh",
+    "meaning": "Blessed peace — a Welsh saint whose holy well still draws pilgrims."
+  },
+  {
+    "id": "wynn",
+    "name": "Wynn",
+    "origin": "Welsh",
+    "meaning": "Fair and blessed — a single, luminous Welsh syllable."
+  },
+  {
+    "id": "yvette",
+    "name": "Yvette",
+    "origin": "French",
+    "meaning": "Yew tree, the archer's wood — feminine of Yves, strong and supple."
+  },
+  {
+    "id": "zelda",
+    "name": "Zelda",
+    "origin": "Germanic",
+    "meaning": "Gray fighter or blessed — a vintage name with literary spirit."
+  },
+  {
+    "id": "alma",
+    "name": "Alma",
+    "origin": "Latin",
+    "meaning": "Soul, nourishing — also the patroness of universities and learning."
+  },
+  {
+    "id": "annika",
+    "name": "Annika",
+    "origin": "Scandinavian",
+    "meaning": "Grace — a Swedish diminutive of Anna, light and clear."
+  },
+  {
+    "id": "arwen",
+    "name": "Arwen",
+    "origin": "Welsh",
+    "meaning": "Noble maiden — the elven princess of Tolkien's Middle-earth."
+  },
+  {
+    "id": "azalea",
+    "name": "Azalea",
+    "origin": "Greek",
+    "meaning": "Flowering shrub of dry earth — bursting into color each spring."
+  },
+  {
+    "id": "briar",
+    "name": "Briar",
+    "origin": "English",
+    "meaning": "Thorny rose patch — the wild, tangled beauty of the hedgerow."
+  },
+  {
+    "id": "calla",
+    "name": "Calla",
+    "origin": "Greek",
+    "meaning": "Most beautiful — also the elegant calla lily, sculptural and pure."
+  },
+  {
+    "id": "cleo",
+    "name": "Cleo",
+    "origin": "Greek",
+    "meaning": "Glory and pride — short for Cleopatra, who carried both in full measure."
+  },
+  {
+    "id": "dahlia",
+    "name": "Dahlia",
+    "origin": "Scandinavian",
+    "meaning": "The dahlia flower — named for the Swedish botanist Anders Dahl."
+  },
+  {
+    "id": "ember",
+    "name": "Ember",
+    "origin": "English",
+    "meaning": "Glowing coal — quiet warmth that holds light through the longest night."
+  },
+  {
+    "id": "esmeralda",
+    "name": "Esmeralda",
+    "origin": "Spanish",
+    "meaning": "Emerald — the deep green gem, also the heroine of Hugo's Notre-Dame de Paris."
+  },
+  {
+    "id": "fleur",
+    "name": "Fleur",
+    "origin": "French",
+    "meaning": "Flower — a single fragrant French word, simple and elegant."
+  },
+  {
+    "id": "harlow",
+    "name": "Harlow",
+    "origin": "English",
+    "meaning": "Hill of stones, fortified place — a place name turned glamorous."
+  },
+  {
+    "id": "hattie",
+    "name": "Hattie",
+    "origin": "Germanic",
+    "meaning": "Estate ruler — a homespun nickname for Harriet with vintage charm."
+  },
+  {
+    "id": "indie",
+    "name": "Indie",
+    "origin": "American",
+    "meaning": "Independent — a free-spirited modern coinage with bohemian roots."
+  },
+  {
+    "id": "jessamine",
+    "name": "Jessamine",
+    "origin": "Persian",
+    "meaning": "Jasmine flower — a vintage poetic form of the fragrant climbing bloom."
+  },
+  {
+    "id": "junia",
+    "name": "Junia",
+    "origin": "Latin",
+    "meaning": "Born in June, youthful — a Roman name carried by an early apostle."
+  },
+  {
+    "id": "kira",
+    "name": "Kira",
+    "origin": "Russian",
+    "meaning": "Sun and ruler — bright, warm, and quietly commanding."
+  },
+  {
+    "id": "lark",
+    "name": "Lark",
+    "origin": "English",
+    "meaning": "Songbird of dawn — first to sing as the sky lightens, the soul of morning."
+  },
+  {
+    "id": "lottie",
+    "name": "Lottie",
+    "origin": "French",
+    "meaning": "Free one — a vintage diminutive of Charlotte, warm and bright."
+  },
+  {
+    "id": "maren",
+    "name": "Maren",
+    "origin": "Latin",
+    "meaning": "Of the sea — a soft Scandinavian form of Marina."
+  },
+  {
+    "id": "marisol",
+    "name": "Marisol",
+    "origin": "Spanish",
+    "meaning": "Sea and sun — Spanish brightness in a single contraction."
+  },
+  {
+    "id": "merrick",
+    "name": "Merrick",
+    "origin": "Welsh",
+    "meaning": "Ruler of the sea — a strong Welsh name with maritime weight."
+  },
+  {
+    "id": "mira",
+    "name": "Mira",
+    "origin": "Slavic",
+    "meaning": "Peace and wonder — also Sanskrit for ocean, full of depth."
+  },
+  {
+    "id": "noelle",
+    "name": "Noelle",
+    "origin": "French",
+    "meaning": "Christmas — a name for daughters born during the season of light."
+  },
+  {
+    "id": "odette",
+    "name": "Odette",
+    "origin": "French",
+    "meaning": "Wealthy and song — the white swan princess of Tchaikovsky's ballet."
+  },
+  {
+    "id": "opal",
+    "name": "Opal",
+    "origin": "Sanskrit",
+    "meaning": "Precious gem of changing fire — believed to hold the colors of all stones."
+  },
+  {
+    "id": "pearl",
+    "name": "Pearl",
+    "origin": "Latin",
+    "meaning": "Treasure of the sea — formed slowly, in silence, around a single grain."
+  },
+  {
+    "id": "piper",
+    "name": "Piper",
+    "origin": "English",
+    "meaning": "Flute player — once an occupational name for traveling musicians."
+  },
+  {
+    "id": "posy",
+    "name": "Posy",
+    "origin": "English",
+    "meaning": "Small bouquet of flowers — a charming, old-fashioned English nickname."
+  },
+  {
+    "id": "rae",
+    "name": "Rae",
+    "origin": "English",
+    "meaning": "Doe, ewe, or ray of light — a small, bright word with many gentle meanings."
+  },
+  {
+    "id": "reverie",
+    "name": "Reverie",
+    "origin": "French",
+    "meaning": "Daydream — a French word for being beautifully, willingly lost in thought."
+  },
+  {
+    "id": "robin",
+    "name": "Robin",
+    "origin": "English",
+    "meaning": "Bright fame — also the songbird that signals the turn toward spring."
+  },
+  {
+    "id": "romi",
+    "name": "Romi",
+    "origin": "Hebrew",
+    "meaning": "Beloved and praised — a modern Israeli name, simple and warm."
+  },
+  {
+    "id": "rumi",
+    "name": "Rumi",
+    "origin": "Japanese",
+    "meaning": "Beauty, or lapis lazuli — also the name of the great Persian Sufi poet."
+  },
+  {
+    "id": "sable",
+    "name": "Sable",
+    "origin": "English",
+    "meaning": "Glossy black — a sleek and richly textured word for darkness."
+  },
+  {
+    "id": "sicily",
+    "name": "Sicily",
+    "origin": "Italian",
+    "meaning": "From the sun-warmed Italian island of orange groves and old myths."
+  },
+  {
+    "id": "sky",
+    "name": "Sky",
+    "origin": "English",
+    "meaning": "Sky — open, vast, and full of weather and wonder."
+  },
+  {
+    "id": "story",
+    "name": "Story",
+    "origin": "English",
+    "meaning": "A tale told — for a child whose life will become its own narrative."
+  },
+  {
+    "id": "sunday",
+    "name": "Sunday",
+    "origin": "English",
+    "meaning": "Day of the sun — a name for daughters born to the brightest day of the week."
+  },
+  {
+    "id": "suri",
+    "name": "Suri",
+    "origin": "Persian",
+    "meaning": "Red rose — a soft Persian word for the deep-colored bloom."
+  },
+  {
+    "id": "talise",
+    "name": "Talise",
+    "origin": "Native American",
+    "meaning": "Beautiful water — a flowing, lyrical name from Native traditions."
+  },
+  {
+    "id": "tilly",
+    "name": "Tilly",
+    "origin": "Germanic",
+    "meaning": "Battle-mighty — a tender nickname for Matilda, all warmth and pluck."
+  },
+  {
+    "id": "tova",
+    "name": "Tova",
+    "origin": "Hebrew",
+    "meaning": "Good — a name that simply states what every parent hopes for their child."
+  },
+  {
+    "id": "vada",
+    "name": "Vada",
+    "origin": "Germanic",
+    "meaning": "Famous ruler, knowing — a vintage name with quiet authority."
+  },
+  {
+    "id": "wilder",
+    "name": "Wilder",
+    "origin": "English",
+    "meaning": "Untamed — a name for a free spirit, unwilling to be tidied."
+  },
+  {
+    "id": "winter",
+    "name": "Winter",
+    "origin": "English",
+    "meaning": "Born in winter — a name of cool serenity and hushed snowfall."
+  },
+  {
+    "id": "zinnia",
+    "name": "Zinnia",
+    "origin": "Latin",
+    "meaning": "Bright zinnia flower — long-lasting and named for the botanist Zinn."
+  },
+  {
+    "id": "aelwen",
+    "name": "Aelwen",
+    "origin": "Welsh",
+    "meaning": "Fair brow — a soft Welsh name praising the openness of a face."
+  },
+  {
+    "id": "althea",
+    "name": "Althea",
+    "origin": "Greek",
+    "meaning": "Healing and wholesome — also the marshmallow plant used in old remedies."
+  },
+  {
+    "id": "amaryllis",
+    "name": "Amaryllis",
+    "origin": "Greek",
+    "meaning": "Sparkling flower — the trumpet bloom celebrated in pastoral poetry."
+  },
+  {
+    "id": "anais",
+    "name": "Anaïs",
+    "origin": "Hebrew",
+    "meaning": "Grace and favor — a French Catalan form of Anna, beloved by writers."
+  },
+  {
+    "id": "antonia",
+    "name": "Antonia",
+    "origin": "Latin",
+    "meaning": "Priceless one — feminine of Anthony, with old Roman dignity."
+  },
+  {
+    "id": "araceli",
+    "name": "Araceli",
+    "origin": "Latin",
+    "meaning": "Altar of heaven — a Spanish name of devotion to the Virgin Mary."
+  },
+  {
+    "id": "arden",
+    "name": "Arden",
+    "origin": "Latin",
+    "meaning": "Burning passion, or eagle valley — also Shakespeare's enchanted forest."
+  },
+  {
+    "id": "ayla",
+    "name": "Ayla",
+    "origin": "Turkish",
+    "meaning": "Halo of light around the moon — soft luminescence, drifting and quiet."
+  },
+  {
+    "id": "bay",
+    "name": "Bay",
+    "origin": "English",
+    "meaning": "Reddish-brown color, or a sweet berry — a small grounded nature name."
+  },
+  {
+    "id": "birdie",
+    "name": "Birdie",
+    "origin": "English",
+    "meaning": "Little bird — a tender pet name with old-fashioned warmth."
+  },
+  {
+    "id": "blossom",
+    "name": "Blossom",
+    "origin": "English",
+    "meaning": "Flower bud opening — the moment of unfolding into the world."
+  },
+  {
+    "id": "callie",
+    "name": "Callie",
+    "origin": "Greek",
+    "meaning": "Most beautiful — a sunny short form of Calliope or Caroline."
+  },
+  {
+    "id": "cassidy",
+    "name": "Cassidy",
+    "origin": "Irish",
+    "meaning": "Curly-haired and clever — a spirited Irish surname turned given name."
+  },
+  {
+    "id": "celia",
+    "name": "Celia",
+    "origin": "Latin",
+    "meaning": "Heaven — an old Roman family name with celestial poise."
+  },
+  {
+    "id": "coral",
+    "name": "Coral",
+    "origin": "Latin",
+    "meaning": "Sea jewel — slow-grown beauty from the warm currents of the reef."
+  },
+  {
+    "id": "cosima",
+    "name": "Cosima",
+    "origin": "Greek",
+    "meaning": "Order, beauty of the universe — feminine of Cosmo, cosmic in scale."
+  },
+  {
+    "id": "darcy",
+    "name": "Darcy",
+    "origin": "Irish",
+    "meaning": "Dark one — also a famous Austen surname carrying romantic weight."
+  },
+  {
+    "id": "echo",
+    "name": "Echo",
+    "origin": "Greek",
+    "meaning": "Reflected sound — the wood nymph who could only repeat what she heard."
+  },
+  {
+    "id": "elke",
+    "name": "Elke",
+    "origin": "Germanic",
+    "meaning": "Noble one — a brisk, cool Frisian and Dutch form of Adelheid."
+  },
+  {
+    "id": "eulalia",
+    "name": "Eulalia",
+    "origin": "Greek",
+    "meaning": "Sweetly speaking — an early Christian saint and patroness of sailors."
+  },
+  {
+    "id": "evadne",
+    "name": "Evadne",
+    "origin": "Greek",
+    "meaning": "Pleasing and fortunate — a Greek mythic figure of dramatic devotion."
+  },
+  {
+    "id": "faye",
+    "name": "Faye",
+    "origin": "English",
+    "meaning": "Fairy and loyalty — a small word with ancient otherworldly resonance."
+  },
+  {
+    "id": "gemma",
+    "name": "Gemma",
+    "origin": "Italian",
+    "meaning": "Precious gemstone — beloved across Italy and the British Isles alike."
+  },
+  {
+    "id": "halcyon",
+    "name": "Halcyon",
+    "origin": "Greek",
+    "meaning": "Calm — the kingfisher of legend who stilled the seas to nest."
+  },
+  {
+    "id": "honor",
+    "name": "Honor",
+    "origin": "Latin",
+    "meaning": "Dignity, integrity — a virtue name with quiet, steady weight."
+  },
+  {
+    "id": "indigo",
+    "name": "Indigo",
+    "origin": "Greek",
+    "meaning": "Deep blue dye from India — also a color in the rainbow's twilight."
+  },
+  {
+    "id": "isolde",
+    "name": "Isolde",
+    "origin": "Welsh",
+    "meaning": "Fair lady — the tragic Celtic princess of the medieval love legend."
+  },
+  {
+    "id": "juno",
+    "name": "Juno",
+    "origin": "Latin",
+    "meaning": "Queen of the heavens — Roman protector of women and marriage."
+  },
+  {
+    "id": "lavender",
+    "name": "Lavender",
+    "origin": "Latin",
+    "meaning": "Fragrant purple flower of calm — long used to soothe sleep and dreams."
+  },
+  {
+    "id": "liesl",
+    "name": "Liesl",
+    "origin": "Germanic",
+    "meaning": "Pledged to God — an Austrian diminutive of Elisabeth."
+  },
+  {
+    "id": "linnet",
+    "name": "Linnet",
+    "origin": "English",
+    "meaning": "Small songbird that nests in hedges — sweet and unassuming."
+  },
+  {
+    "id": "lyra",
+    "name": "Lyra",
+    "origin": "Greek",
+    "meaning": "The lyre, and its constellation — the harp-shape of poetry in the night sky."
+  },
+  {
+    "id": "maisie",
+    "name": "Maisie",
+    "origin": "Scottish",
+    "meaning": "Pearl — a Scottish diminutive of Margaret with bright, simple charm."
+  },
+  {
+    "id": "manon",
+    "name": "Manon",
+    "origin": "French",
+    "meaning": "Bitter and beloved — a French diminutive immortalized in opera."
+  },
+  {
+    "id": "margaux",
+    "name": "Margaux",
+    "origin": "French",
+    "meaning": "Pearl — a French spelling tied to the great vineyards of Bordeaux."
+  },
+  {
+    "id": "meadow",
+    "name": "Meadow",
+    "origin": "English",
+    "meaning": "Field of wildflowers — open, soft, full of slow afternoon light."
+  },
+  {
+    "id": "naia",
+    "name": "Naia",
+    "origin": "Basque",
+    "meaning": "Wave — a flowing Basque name evoking water in motion."
+  },
+  {
+    "id": "nell",
+    "name": "Nell",
+    "origin": "Greek",
+    "meaning": "Bright shining one — a vintage short form of Eleanor or Helen."
+  },
+  {
+    "id": "nour",
+    "name": "Nour",
+    "origin": "Arabic",
+    "meaning": "Light — a luminous and beloved Arabic name for both sons and daughters."
+  },
+  {
+    "id": "nyx",
+    "name": "Nyx",
+    "origin": "Greek",
+    "meaning": "Night — the ancient Greek goddess older than the gods themselves."
+  },
+  {
+    "id": "olwen",
+    "name": "Olwen",
+    "origin": "Welsh",
+    "meaning": "White footprint — a Welsh maiden whose path bloomed white clovers."
+  },
+  {
+    "id": "pia",
+    "name": "Pia",
+    "origin": "Latin",
+    "meaning": "Devout, pious — feminine of Pius, a name of quiet faith."
+  },
+  {
+    "id": "rosa",
+    "name": "Rosa",
+    "origin": "Latin",
+    "meaning": "Rose — direct and unadorned, the flower itself stated as a name."
+  },
+  {
+    "id": "saskia",
+    "name": "Saskia",
+    "origin": "Dutch",
+    "meaning": "Saxon, protector — beloved in the Netherlands, beloved by Rembrandt."
+  },
+  {
+    "id": "seren",
+    "name": "Seren",
+    "origin": "Welsh",
+    "meaning": "Star — a single bright Welsh syllable lifted skyward."
+  },
+  {
+    "id": "solene",
+    "name": "Solene",
+    "origin": "French",
+    "meaning": "Solemn and dignified — a name with quiet ceremony in its sound."
+  },
+  {
+    "id": "sonia",
+    "name": "Sonia",
+    "origin": "Slavic",
+    "meaning": "Wisdom — a Russian and Spanish form of Sophia."
+  },
+  {
+    "id": "sorrel",
+    "name": "Sorrel",
+    "origin": "French",
+    "meaning": "Reddish-brown, or the tangy green herb of country fields."
+  },
+  {
+    "id": "suki",
+    "name": "Suki",
+    "origin": "Japanese",
+    "meaning": "Beloved — a tender Japanese name and a gentle English nickname for Susan."
+  },
+  {
+    "id": "sybil",
+    "name": "Sybil",
+    "origin": "Greek",
+    "meaning": "Prophetess and oracle — the woman who could see the unfolding of fate."
+  },
+  {
+    "id": "tove",
+    "name": "Tove",
+    "origin": "Norse",
+    "meaning": "Beautiful, like thunder — a Scandinavian name of ancient resonance."
+  },
+  {
+    "id": "vienna",
+    "name": "Vienna",
+    "origin": "Latin",
+    "meaning": "From the city of music and old gardens at the heart of Europe."
+  },
+  {
+    "id": "wisteria",
+    "name": "Wisteria",
+    "origin": "English",
+    "meaning": "Cascading purple vine flower — slow-growing, fragrant, and worth the wait."
+  },
+  {
+    "id": "yara",
+    "name": "Yara",
+    "origin": "Arabic",
+    "meaning": "Small butterfly, or water lady — also a Brazilian river goddess."
+  },
+  {
+    "id": "zephyrine",
+    "name": "Zephyrine",
+    "origin": "Greek",
+    "meaning": "West wind — soft and warm, the breath that brings the spring."
+  },
+  {
+    "id": "adelaide",
+    "name": "Adelaide",
+    "origin": "Germanic",
+    "meaning": "Noble nature — a name carried by queens and saints, dignified without feeling distant."
+  },
+  {
+    "id": "adeline",
+    "name": "Adeline",
+    "origin": "Germanic",
+    "meaning": "Noble and kind — a softer cousin of Adelaide with old European warmth."
+  },
+  {
+    "id": "alina",
+    "name": "Alina",
+    "origin": "Slavic",
+    "meaning": "Bright and beautiful — beloved in Polish and Central European naming traditions."
+  },
+  {
+    "id": "anneliese",
+    "name": "Anneliese",
+    "origin": "Germanic",
+    "meaning": "Grace pledged to God — a graceful German compound of Anna and Liese."
+  },
+  {
+    "id": "aubrey",
+    "name": "Aubrey",
+    "origin": "Germanic",
+    "meaning": "Elf ruler — a medieval name with a gentle, storybook kind of strength."
+  },
+  {
+    "id": "bridget",
+    "name": "Bridget",
+    "origin": "Irish",
+    "meaning": "Exalted one — tied to Saint Brigid, patron of poetry, healing, and hearth."
+  },
+  {
+    "id": "brielle",
+    "name": "Brielle",
+    "origin": "French",
+    "meaning": "God is my strength — a bright short form of Gabrielle with modern charm."
+  },
+  {
+    "id": "catalina",
+    "name": "Catalina",
+    "origin": "Spanish",
+    "meaning": "Pure — a melodic Spanish form of Katherine, sunlit and strong."
+  },
+  {
+    "id": "cecilia",
+    "name": "Cecilia",
+    "origin": "Latin",
+    "meaning": "Heavenly musician — the patron saint of music and a name of refined harmony."
+  },
+  {
+    "id": "daphne",
+    "name": "Daphne",
+    "origin": "Greek",
+    "meaning": "Laurel tree — the nymph transformed into evergreen victory and protection."
+  },
+  {
+    "id": "eden",
+    "name": "Eden",
+    "origin": "Hebrew",
+    "meaning": "Delight and paradise — a garden name filled with peace and first beginnings."
+  },
+  {
+    "id": "eliana",
+    "name": "Eliana",
+    "origin": "Hebrew",
+    "meaning": "My God has answered — a hopeful name for a long-awaited blessing."
+  },
+  {
+    "id": "emilia",
+    "name": "Emilia",
+    "origin": "Latin",
+    "meaning": "Rival or eager one — elegant across Europe, with literary strength from Shakespeare."
+  },
+  {
+    "id": "felicity",
+    "name": "Felicity",
+    "origin": "Latin",
+    "meaning": "Happiness and good fortune — a virtue name that feels bright and generous."
+  },
+  {
+    "id": "giselle",
+    "name": "Giselle",
+    "origin": "Germanic",
+    "meaning": "Pledge or promise — graceful as the romantic ballet that made it famous."
+  },
+  {
+    "id": "hilda",
+    "name": "Hilda",
+    "origin": "Germanic",
+    "meaning": "Battle woman — an old German name with sturdy courage and vintage charm."
+  },
+  {
+    "id": "ilona",
+    "name": "Ilona",
+    "origin": "Hungarian",
+    "meaning": "Shining light — a Central European form of Helen, warm and luminous."
+  },
+  {
+    "id": "irena",
+    "name": "Irena",
+    "origin": "Greek",
+    "meaning": "Peace — a Polish and Slavic form of Irene with quiet, steady grace."
+  },
+  {
+    "id": "jadwiga",
+    "name": "Jadwiga",
+    "origin": "Polish",
+    "meaning": "Battle and refuge — the Polish form of Hedwig, borne by a beloved queen-saint."
+  },
+  {
+    "id": "jolanta",
+    "name": "Jolanta",
+    "origin": "Polish",
+    "meaning": "Violet flower — a lyrical Polish form of Yolanda, gentle and floral."
+  },
+  {
+    "id": "karolina",
+    "name": "Karolina",
+    "origin": "Slavic",
+    "meaning": "Free woman — a Polish and Central European form of Caroline."
+  },
+  {
+    "id": "kasia",
+    "name": "Kasia",
+    "origin": "Polish",
+    "meaning": "Pure — a warm Polish diminutive of Katarzyna, familiar and affectionate."
+  },
+  {
+    "id": "kylie",
+    "name": "Kylie",
+    "origin": "Australian",
+    "meaning": "Boomerang — a bright modern name linked to returning strength and graceful motion."
+  },
+  {
+    "id": "laurel",
+    "name": "Laurel",
+    "origin": "Latin",
+    "meaning": "Laurel tree — ancient crown of poets, victors, and those who endure."
+  },
+  {
+    "id": "liana",
+    "name": "Liana",
+    "origin": "French",
+    "meaning": "To climb like a vine — graceful, flexible, and reaching toward light."
+  },
+  {
+    "id": "liliana",
+    "name": "Liliana",
+    "origin": "Latin",
+    "meaning": "Lily flower — a fuller, romantic form carrying purity and renewal."
+  },
+  {
+    "id": "lorelei",
+    "name": "Lorelei",
+    "origin": "German",
+    "meaning": "Murmuring rock — the legendary Rhine maiden whose song enchanted sailors."
+  },
+  {
+    "id": "lydia",
+    "name": "Lydia",
+    "origin": "Greek",
+    "meaning": "Woman from Lydia — an ancient region known for music, color, and commerce."
+  },
+  {
+    "id": "madeleine",
+    "name": "Madeleine",
+    "origin": "French",
+    "meaning": "From Magdala, the tower — elegant, literary, and softly enduring."
+  },
+  {
+    "id": "madison",
+    "name": "Madison",
+    "origin": "English",
+    "meaning": "Child of Maud — a modern American favorite with sturdy surname roots."
+  },
+  {
+    "id": "marta",
+    "name": "Marta",
+    "origin": "Aramaic",
+    "meaning": "Lady of the house — a Polish and Spanish form of Martha, capable and warm."
+  },
+  {
+    "id": "mirela",
+    "name": "Mirela",
+    "origin": "Slavic",
+    "meaning": "Peace and admiration — a melodic Eastern European name with gentle strength."
+  },
+  {
+    "id": "natalie",
+    "name": "Natalie",
+    "origin": "Latin",
+    "meaning": "Birthday of the Lord — a classic name connected to Christmas and new light."
+  },
+  {
+    "id": "nina",
+    "name": "Nina",
+    "origin": "Spanish",
+    "meaning": "Little girl, grace, or dreamer — a small international name with many tender roots."
+  },
+  {
+    "id": "orla",
+    "name": "Orla",
+    "origin": "Irish",
+    "meaning": "Golden princess — an ancient Irish royal name with a bright, simple sound."
+  },
+  {
+    "id": "paulina",
+    "name": "Paulina",
+    "origin": "Latin",
+    "meaning": "Small and humble — a graceful feminine form of Paul, beloved in Poland and beyond."
+  },
+  {
+    "id": "selma",
+    "name": "Selma",
+    "origin": "Germanic",
+    "meaning": "Divine helmet or peaceful protection — vintage, strong, and quietly noble."
+  },
+  {
+    "id": "stefania",
+    "name": "Stefania",
+    "origin": "Greek",
+    "meaning": "Crown or garland — a Polish and Italian form of Stephanie, celebratory and regal."
+  },
+  {
+    "id": "susanna",
+    "name": "Susanna",
+    "origin": "Hebrew",
+    "meaning": "Lily — an old biblical name that feels musical, faithful, and bright."
+  },
+  {
+    "id": "thalia",
+    "name": "Thalia",
+    "origin": "Greek",
+    "meaning": "To blossom — one of the muses, patron of comedy and joyful poetry."
+  },
+  {
+    "id": "veronika",
+    "name": "Veronika",
+    "origin": "Greek",
+    "meaning": "Bearer of victory — a Central European spelling with strength and poise."
+  },
+  {
+    "id": "willa",
+    "name": "Willa",
+    "origin": "Germanic",
+    "meaning": "Resolute protector — feminine of William, simple and quietly brave."
+  },
+  {
+    "id": "xenia",
+    "name": "Xenia",
+    "origin": "Greek",
+    "meaning": "Hospitality — the sacred kindness shown to guests and strangers."
+  },
+  {
+    "id": "zofia",
+    "name": "Zofia",
+    "origin": "Polish",
+    "meaning": "Wisdom — the Polish form of Sophia, elegant and deeply rooted."
+  },
+  {
+    "id": "zosia",
+    "name": "Zosia",
+    "origin": "Polish",
+    "meaning": "Wisdom — an affectionate Polish diminutive of Zofia, sweet and familiar."
+  },
+  {
+    "id": "louisa",
+    "name": "Louisa",
+    "origin": "Germanic",
+    "meaning": "Renowned warrior — a literary, graceful feminine form of Louis."
+  },
+  {
+    "id": "melina",
+    "name": "Melina",
+    "origin": "Greek",
+    "meaning": "Honey — warm, golden, and sweetly connected to Mediterranean tradition."
+  },
+  {
+    "id": "ramona",
+    "name": "Ramona",
+    "origin": "Spanish",
+    "meaning": "Wise protector — a strong, friendly name made familiar by beloved children's books."
+  }
 ]
